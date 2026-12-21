@@ -19,7 +19,8 @@ img{display:block}
 ::selection{background:var(--p-action);color:var(--p-action-ink)}
 .sr-only{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
 :focus-visible{outline:2px solid var(--action,var(--p-action));outline-offset:5px}
-.jk-mark{width:40px;height:40px;display:inline-flex;align-items:center;justify-content:center;background:var(--p-action);color:var(--p-action-ink);border-radius:var(--r-md);font:500 24px/1 var(--font-display);letter-spacing:-.06em;flex-shrink:0}
+.jk-mark{width:40px;height:40px;display:inline-flex;align-items:center;justify-content:center;overflow:hidden;background:#fff;border-radius:var(--r-md);flex-shrink:0}
+.jk-mark img{width:64px;height:64px;max-width:none;object-fit:contain}
 .nav__logo{gap:12px!important;white-space:nowrap}
 .logo-role{display:block;font-size:13px;font-weight:400;letter-spacing:0;color:var(--muted);margin-top:4px}
 .nav__actions{gap:12px}
@@ -179,7 +180,8 @@ img{display:block}
 @media(max-width:639px){
  .logo-role{display:none}
  .nav__logo{font-size:18px}
- .jk-mark{width:32px;height:32px;font-size:20px}
+ .jk-mark{width:32px;height:32px}
+ .jk-mark img{width:52px;height:52px}
  .nav .nav__bar{gap:12px}
  .nav .nav__actions{display:flex!important;margin-left:auto;gap:8px}
  .nav-contact{display:none!important}
