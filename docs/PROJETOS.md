@@ -37,7 +37,7 @@ A seção exibe tecnologias usadas nos projetos, sem porcentagens de domínio, a
 
 ## Perfil profissional
 
-O LinkedIn informado é [João Kelvin](https://www.linkedin.com/in/joaokelvindev/). A leitura pública foi bloqueada. Formação em Análise e Desenvolvimento de Sistemas e estágio de TI no Grau Técnico Dirceu, de junho a dezembro de 2025, foram preservados do portfólio anterior. O estado acadêmico atual não pôde ser confirmado pelo LinkedIn. O PDF do currículo foi preservado, sem reescrita.
+O LinkedIn informado é [João Kelvin](https://www.linkedin.com/in/joaokelvindev/). A leitura pública foi bloqueada. Formação em Análise e Desenvolvimento de Sistemas e estágio de TI no Grau Técnico Dirceu, de junho a dezembro de 2025, foram preservados do portfólio anterior. O estado acadêmico atual não pôde ser confirmado pelo LinkedIn.
 
 ## Imagens
 

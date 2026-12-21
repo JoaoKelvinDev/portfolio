@@ -58,4 +58,4 @@ Fontes e ícones são locais, com as respectivas licenças. O site não carrega 
 - [Verificações e limitações](docs/VERIFICACAO.md).
 - Cópia do conteúdo anterior à renovação: `.backups/antes-da-renovacao-2026-11-18/`.
 
-As imagens anteriores e o PDF anterior do currículo foram preservados. A cópia de segurança inclui o `index.html` que já tinha alterações locais antes do início deste trabalho.
+As imagens anteriores foram preservadas. A cópia de segurança inclui o `index.html` que já tinha alterações locais antes do início deste trabalho.

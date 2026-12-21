@@ -327,3 +327,18 @@ main>.projects-section,main>.skills-section,main>.about-section,main>.archive-se
  .hero-buttons .btn{flex:1 1 0;padding-inline:8px;white-space:nowrap}
  .profile-facts{padding:4px 20px}
 }
+/* Contato: canais em botões com ícone */
+.ico{width:24px;height:24px;display:block;flex-shrink:0}
+.portfolio-footer .contact-channels{gap:12px;margin-top:0}
+.contact-channels>a{flex-direction:row;align-items:center;gap:20px;padding:16px 20px;border:1px solid color-mix(in srgb,var(--p-accent) 35%,transparent);border-radius:var(--r-lg);background:var(--p-surface);transition:border-color 150ms var(--ease),background-color 150ms var(--ease)}
+.contact-channels>a>.channel-icon{display:grid;place-items:center;width:52px;height:52px;border-radius:var(--r-md);background:var(--p-action);color:var(--p-action-ink);flex-shrink:0}
+.contact-channels>a>.channel-text{display:grid;gap:2px;min-width:0;font-family:var(--font-text)}
+.channel-text>span{font-size:15px;line-height:1.4;color:var(--p-muted)}
+.contact-channels .channel-text strong{font-size:20px;line-height:1.3;font-weight:600;letter-spacing:-.01em;color:var(--p-ink)}
+.portfolio-footer .footer-links{gap:12px}
+.footer-links>a{gap:10px;padding:0 16px;min-height:48px;border:1px solid color-mix(in srgb,var(--p-accent) 45%,transparent);border-radius:var(--r-md);transition:background-color 150ms var(--ease),color 150ms var(--ease)}
+.footer-links .ico{width:20px;height:20px;color:var(--p-accent)}
+@media(hover:hover){.contact-channels>a:hover{border-color:var(--p-accent);background:color-mix(in srgb,var(--p-accent) 10%,var(--p-surface))}.footer-links>a:hover,.footer-links>a:hover .ico{background:var(--p-action);color:var(--p-action-ink)}}
+@media(max-width:639px){.portfolio-footer .footer-links{display:grid;grid-template-columns:1fr 1fr;width:100%}}
+footer.closing.portfolio-footer{height:auto;min-height:100svh;display:flex;flex-direction:column}
+footer.closing.portfolio-footer>.wrap{flex:1 0 auto;height:auto}
