@@ -1,12 +1,12 @@
 <!doctype html>
-<html lang="pt-BR" data-type="software" data-radius="soft" data-ground="sky" data-buttons="solid" data-motion="live">
+<html lang="pt-BR" data-theme="dark" data-palette="glacier" data-type="software" data-radius="soft" data-ground="sky" data-buttons="solid" data-motion="live">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>João Kelvin — Desenvolvedor Full Stack</title>
   <meta name="description" content="Portfólio de João Kelvin. Desenvolvedor Full Stack em Teresina, PI. Aplicações web, APIs, automações e agentes de IA com Python, TypeScript, Node.js e React.">
   <meta name="page-type" content="software"><meta name="site-kind" content="software">
-  <meta name="theme-color" content="#eef0f3">
+  <meta name="theme-color" content="#05080c">
   <meta property="og:title" content="João Kelvin — Desenvolvedor Full Stack">
   <meta property="og:description" content="Desenvolvimento de software com Python, Node.js, TypeScript e React. Projetos, tecnologias e trajetória.">
   <meta property="og:type" content="website"><meta property="og:locale" content="pt_BR">
@@ -20,7 +20,7 @@
   <link rel="stylesheet" href="assets/motion/motion.css">
   <link rel="stylesheet" href="assets/layout/layout.css">
   <link rel="stylesheet" href="assets/portfolio.css">
-  <script>try{const t=localStorage.getItem('jk-theme');if(t==='dark')document.documentElement.dataset.theme=t}catch{}document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+  <script>try{const d=document.documentElement.dataset,t=localStorage.getItem('jk-theme');if(t==='dark'||t==='light')d.theme=t;}catch{}document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
   <script defer src="assets/portfolio.js"></script>
   <script type="module" src="assets/system.js"></script>
   <script type="module" src="assets/layout/layout.js"></script>
@@ -46,22 +46,23 @@
   </div>
 </header>
 <main id="top">
-  <section class="hero hero--triptych" data-enter aria-labelledby="hero-h">
-    <div class="wrap"><div class="hero-text grid hero__grid">
-      <div class="span-3 hero-intro">
-        <p class="hero-kicker">16 projetos de software</p>
-        <h1 id="hero-h">Software,<br> da API à<br> interface.</h1>
-        <p class="hero__lead">Sou João Kelvin, desenvolvedor full stack. Crio aplicações web, APIs e automações com Python, TypeScript e React.</p>
-        <p class="hero-signature">Back-end como base.<br>Experiência como parte da entrega.</p>
+  <section class="hero hero--about" data-enter aria-labelledby="hero-h">
+    <div class="wrap"><div class="hero-text about-hero">
+      <div class="hero-intro">
+        <p class="hero-role">João Kelvin, desenvolvedor full stack</p>
+        <h1 id="hero-h">Sistemas, automações e IA para empresas reais.</h1>
+        <p class="hero__lead">Crio sistemas web, APIs, automações e agentes de IA, do banco de dados à interface, com testes e atenção ao desempenho em produção.</p>
+        <p class="hero-more">Na Imobiliária R3R, evoluo o sistema interno e desenvolvo, com a gestão de TI, a ferramenta de chamados que substitui os pedidos por WhatsApp. Pela JK Systems, crio soluções sob medida.</p>
+        <div class="hero-buttons"><a class="btn btn--primary" href="mailto:jkelvindev@gmail.com">Vamos conversar</a><a class="btn btn--secondary" href="#projetos">Ver projetos</a></div>
       </div>
-      <div class="ly-collage span-6 start-4" data-enter-media aria-label="Seleção visual dos projetos SEA, Sistema Veterinário e Açaí Ki-Delícia">
-        <div class="ly-collage__set is-on">
-          <a href="projetos/sea.html" class="ly-piece hero-sea m-zoom" aria-label="Conhecer o projeto SEA"><img src="assets/projects/sea.webp" srcset="assets/projects/sea-160.webp 160w, assets/projects/sea-240.webp 240w, assets/projects/sea-480.webp 480w, assets/projects/sea-800.webp 800w, assets/projects/sea.webp 1200w" sizes="(max-width:1023px) 85vw, 42vw" width="1200" height="800" alt="Capa conceitual do SEA, com criação de atividade por voz" fetchpriority="high" decoding="async"></a>
-          <a href="projetos/vetsys.html" class="ly-piece hero-vet m-zoom" aria-label="Conhecer o Sistema Veterinário"><img src="assets/projects/vetsys.webp" srcset="assets/projects/vetsys-160.webp 160w, assets/projects/vetsys-240.webp 240w, assets/projects/vetsys-480.webp 480w, assets/projects/vetsys-800.webp 800w, assets/projects/vetsys.webp 1200w" sizes="(max-width:1023px) 56vw, 28vw" width="1200" height="800" alt="Capa conceitual do sistema de agenda e prontuário veterinário" decoding="async"></a>
-          <a href="projetos/acai.html" class="ly-piece hero-acai m-zoom" aria-label="Conhecer o Açaí Ki-Delícia"><img src="assets/projects/acai.webp" srcset="assets/projects/acai-160.webp 160w, assets/projects/acai-240.webp 240w, assets/projects/acai-480.webp 480w, assets/projects/acai-800.webp 800w, assets/projects/acai.webp 1200w" sizes="(max-width:639px) 73vw, (max-width:1023px) 60vw, 29vw" width="1200" height="800" alt="Capa conceitual do cardápio de açaí e personalização de pedidos" decoding="async"></a>
-        </div>
-      </div>
-      <div class="hero__cta span-3 start-10"><div class="hero-actions"><a class="btn btn--primary" href="mailto:jkelvindev@gmail.com">Vamos conversar</a><a class="btn btn--secondary" href="#projetos">Ver projetos</a><span class="hero-note">Explore o trabalho<br>e o código por trás dele.</span></div></div>
+      <dl class="profile-facts">
+        <div><dt>Atualmente</dt><dd>Desenvolvedor Full Stack (Estágio)<span>Imobiliária R3R</span></dd></div>
+        <div><dt>Projetos próprios</dt><dd>Fundador da JK Systems<span>Sites, sistemas e automações sob medida</span></dd></div>
+        <div><dt>Formação</dt><dd>Análise e Desenvolvimento de Sistemas<span>UNINASSAU, concluído em 2026</span></dd></div>
+        <div><dt>Principais tecnologias</dt><dd>Python, FastAPI, TypeScript, React, Node.js e PostgreSQL</dd></div>
+        <div><dt>Disponibilidade</dt><dd>Remoto, híbrido ou presencial<span>Teresina, PI</span></dd></div>
+        <div><dt>Perfis</dt><dd class="profile-links"><a href="https://www.linkedin.com/in/joaokelvindev/" target="_blank" rel="noopener noreferrer">LinkedIn<span class="sr-only"> (abre em nova aba)</span></a><a href="https://github.com/JoaoKelvinDev" target="_blank" rel="noopener noreferrer">GitHub<span class="sr-only"> (abre em nova aba)</span></a><a href="assets/files/joao-kelvin-curriculo.pdf" download="Joao-Kelvin-Curriculo.pdf">Currículo</a></dd></div>
+      </dl>
     </div></div>
   </section>
 
@@ -116,7 +117,7 @@
         <article class="skill-group"><div class="skill-heading"><span class="skill-symbol" aria-hidden="true">{ }</span><h3>Back-end & APIs</h3></div><p>APIs REST, validação de dados, autenticação e organização de regras de negócio.</p><div class="tech-list"><span><img src="assets/icons/python.svg" loading="lazy" alt="" width="24" height="24">Python</span><span><img src="assets/icons/nodejs.svg" loading="lazy" alt="" width="24" height="24">Node.js</span><span><img src="assets/icons/fastapi.svg" loading="lazy" alt="" width="24" height="24">FastAPI</span><span>Express</span><span>Fastify</span><span>Pydantic</span><span>JWT</span><span>Webhooks</span></div></article>
         <article class="skill-group"><div class="skill-heading"><span class="skill-symbol" aria-hidden="true">&lt;/&gt;</span><h3>Front-end & interfaces</h3></div><p>Aplicações responsivas, componentes reutilizáveis e integração com APIs.</p><div class="tech-list"><span><img src="assets/icons/react.svg" loading="lazy" alt="" width="24" height="24">React</span><span><img src="assets/icons/typescript.svg" loading="lazy" alt="" width="24" height="24">TypeScript</span><span><img src="assets/icons/nextjs.svg" loading="lazy" alt="" width="24" height="24">Next.js</span><span>JavaScript</span><span>TanStack</span><span>Tailwind CSS</span><span>Radix UI</span><span>Vite</span></div></article>
         <article class="skill-group"><div class="skill-heading"><span class="skill-symbol" aria-hidden="true">db</span><h3>Dados & persistência</h3></div><p>Modelagem relacional, migrações, tratamento de planilhas e acesso a dados.</p><div class="tech-list"><span><img src="assets/icons/postgresql.svg" loading="lazy" alt="" width="24" height="24">PostgreSQL</span><span><img src="assets/icons/supabase.svg" loading="lazy" alt="" width="24" height="24">Supabase & RLS</span><span>SQLite</span><span>MySQL</span><span>SQLAlchemy</span><span>Alembic</span><span>Drizzle ORM</span><span>Pandas</span></div></article>
-        <article class="skill-group"><div class="skill-heading"><span class="skill-symbol" aria-hidden="true">//</span><h3>IA, automação & infra</h3></div><p>Agentes de IA, fluxos automatizados, testes e monitoramento de infraestrutura.</p><div class="tech-list"><span><img src="assets/icons/docker.svg" loading="lazy" alt="" width="24" height="24">Docker</span><span><img src="assets/icons/git.svg" loading="lazy" alt="" width="24" height="24">Git</span><span>n8n</span><span>Gemini API</span><span>Ollama</span><span>FFmpeg</span><span>Zabbix</span><span>GitHub Actions</span><span>pytest</span><span>Vitest</span><span>Playwright</span></div></article>
+        <article class="skill-group"><div class="skill-heading"><span class="skill-symbol" aria-hidden="true">//</span><h3>IA, automação & infra</h3></div><p>Agentes de IA, fluxos automatizados, testes e monitoramento de infraestrutura.</p><div class="tech-list"><span><img src="assets/icons/docker.svg" loading="lazy" alt="" width="24" height="24">Docker</span><span><img src="assets/icons/git.svg" loading="lazy" alt="" width="24" height="24">Git</span><span>n8n</span><span>API do WhatsApp</span><span>Gemini API</span><span>Ollama</span><span>FFmpeg</span><span>Zabbix</span><span>GitHub Actions</span><span>pytest</span><span>Vitest</span><span>Playwright</span></div></article>
       </div>
     </div>
   </section>
@@ -124,15 +125,17 @@
   <section id="sobre" class="about-section" data-moment="word-highlight" aria-labelledby="about-h">
     <div class="wrap">
       <h2 id="about-h">Um pouco da minha trajetória.</h2>
-      <div class="grid about-grid"><div class="span-6">
+      <div class="grid about-grid"><div class="span-5">
         <p class="mo-wh__text about-statement">Meu foco é conectar <strong>código</strong> a problemas reais, do tratamento dos dados à experiência de quem usa o sistema.</p>
-        <p class="about-copy">Sou desenvolvedor full stack, formado em Análise e Desenvolvimento de Sistemas. Trabalho em Teresina, PI, com sistemas web, automações, agentes de IA e infraestrutura.</p>
-        <p class="about-copy">Disponível para trabalho remoto, híbrido ou presencial. Leio documentação técnica em inglês e tenho conversação básica a intermediária.</p>
+        <p class="about-copy">Valorizo qualidade de código, automação de processos e desempenho em produção. Gosto de participar da solução inteira, do banco de dados à tela.</p>
         <a class="link resume-link" href="assets/files/joao-kelvin-curriculo.pdf" download="Joao-Kelvin-Curriculo.pdf">Baixar currículo</a>
-      </div><div class="span-6 journey">
-        <article><span class="journey-date">Nov 2026 — Atual</span><h3>Desenvolvedor Full Stack (Estágio)<br><span class="muted">Imobiliária R3R</span></h3><ul><li>Evolução e correção do sistema interno, do front-end à API, com TypeScript, JavaScript e Python.</li><li>Sistema próprio de chamados, criado com a gestão de TI para substituir pedidos manuais pelo WhatsApp.</li><li>Fluxos no n8n, agentes de IA, Docker e monitoramento com Zabbix.</li></ul></article>
-        <article><span class="journey-date">Jul — Dez 2025</span><h3>Estágio de TI<br><span class="muted">Grau Técnico Dirceu</span></h3><ul><li>Instrução e apoio técnico aos alunos, com foco em programação.</li><li>Automação da consolidação de planilhas acadêmicas com Python.</li><li>Manutenção de computadores e redes, e página web para a feira institucional.</li></ul></article>
-        <article><span class="journey-date">Concluído em 2026</span><h3>Análise e Desenvolvimento de Sistemas<br><span class="muted">UNINASSAU</span></h3></article>
+      </div><div class="span-7 start-6 timeline-card">
+        <p class="tl-label">Trajetória</p>
+        <ol class="timeline">
+          <li><span class="tl-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 8h16v11H4zM9 8V5h6v3M9 8v11m6-11v11"/></svg></span><div class="tl-head"><div><h3>Desenvolvedor Full Stack (Estágio)</h3><p class="tl-org">Imobiliária R3R</p></div><span class="tl-date is-now">Nov 2026 – atual</span></div><ul><li>Evolução e correção do sistema interno (front-end, API e back-end) com TypeScript e Python.</li><li>Sistema próprio de chamados com a gestão de TI, substituindo pedidos manuais pelo WhatsApp.</li><li>Agente de IA no WhatsApp para atendimento e qualificação de clientes, com migração para a API oficial.</li><li>Sistemas internos: gestão de atividades da equipe, gerador de propostas e migração para um sistema de gestão próprio.</li><li>Integração de CRM, APIs e bases de dados, com fluxos no n8n, Docker e Zabbix.</li></ul></li>
+          <li><span class="tl-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 8h16v11H4zM9 8V5h6v3M9 8v11m6-11v11"/></svg></span><div class="tl-head"><div><h3>Estagiário de TI</h3><p class="tl-org">Grau Técnico · Unidade Dirceu</p></div><span class="tl-date">Jul – Dez 2025</span></div><ul><li>Instrutor e apoio técnico aos alunos, com foco em programação.</li><li>Automação em Python da análise de planilhas acadêmicas.</li><li>Manutenção de computadores, redes e estações de trabalho.</li></ul></li>
+          <li><span class="tl-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M2 9.5 12 5l10 4.5L12 14zM6 11.5V16c3 2.5 9 2.5 12 0v-4.5M22 9.5V15"/></svg></span><div class="tl-head"><div><h3>Análise e Desenvolvimento de Sistemas</h3><p class="tl-org">UNINASSAU</p></div><span class="tl-date">Concluído em 2026</span></div><ul><li>Tecnólogo em ADS: desenvolvimento de software, banco de dados e engenharia de sistemas.</li><li>Inglês: leitura técnica avançada e conversação básica/intermediária.</li></ul></li>
+        </ol>
       </div></div>
     </div>
   </section>

@@ -69,3 +69,4 @@ Esta seção prevalece sobre as anteriores quando houver diferença.
 - Experiência (R3R e Grau Técnico), formação concluída e habilidades seguem o currículo de dezembro de 2026, agora disponível para download.
 - As quatro capas novas usam telas reais. O Finance Hub usa valores fictícios.
 - O Radar segue sem link de demonstração: em 21/12 a API publicada respondeu 503.
+- Tema Glacier Blue, com o escuro como padrão, início com apresentação pessoal e trajetória em linha do tempo. O currículo para download inclui as atividades da R3R informadas por João Kelvin em 21/12.

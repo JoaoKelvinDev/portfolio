@@ -3,7 +3,7 @@
   document.addEventListener('keydown',event=>{if(event.key==='Tab')root.style.scrollBehavior='auto';});
   document.addEventListener('pointerdown',()=>{root.style.scrollBehavior='';},{passive:true});
   const theme=document.querySelector('.theme-toggle');
-  function syncTheme(){const dark=root.dataset.theme==='dark';theme?.setAttribute('aria-pressed',String(dark));theme?.setAttribute('aria-label',dark?'Ativar tema claro':'Ativar tema escuro');document.querySelector('meta[name="theme-color"]')?.setAttribute('content',dark?'#0e1117':'#eef0f3');}
+  function syncTheme(){const dark=root.dataset.theme==='dark';theme?.setAttribute('aria-pressed',String(dark));theme?.setAttribute('aria-label',dark?'Ativar tema claro':'Ativar tema escuro');document.querySelector('meta[name="theme-color"]')?.setAttribute('content',getComputedStyle(root).getPropertyValue('--p-bg').trim());}
   syncTheme();
   theme?.addEventListener('click',()=>{root.dataset.theme=root.dataset.theme==='dark'?'light':'dark';try{localStorage.setItem('jk-theme',root.dataset.theme);}catch{}syncTheme();});
   document.querySelectorAll('[data-year]').forEach(el=>{el.textContent=new Intl.DateTimeFormat('pt-BR',{year:'numeric',timeZone:'America/Sao_Paulo'}).format(new Date());});
