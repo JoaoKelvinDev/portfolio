@@ -1,0 +1,44 @@
+[
+  {
+    "id": "sea",
+    "prompt": "Use case: product-mockup. Create one polished landscape 3:2 portfolio cover for SEA, Sistema Educacional Avançado, a Brazilian educational software project. A beautiful clean straight-on white desktop web application on a warm pale yellow background, generous space and soft studio shadows. Green/teal sidebar with small text SEA, central activity creation worksheet with heading 'Nova atividade', a visible mint green audio waveform input, a small cream floating quiz sheet offset beside the main screen without hiding key content. Clean elegant realistic product photography meets editorial digital design. The product combines voice input, activity creation and student learning support. Interface in Portuguese, only a few legible words, no invented metrics or brand logos, no people, no surrounding laptop, no watermark. Main app occupies 80% of the image, all screen edges visible. Bright premium finish, balanced front-on arrangement, no purple.",
+    "tool": "image_gen (ferramenta integrada)",
+    "original": "originals/sea.png",
+    "web": "sea.webp"
+  },
+  {
+    "id": "vetsys",
+    "prompt": "Use case: product-mockup. One premium landscape 3:2 conceptual portfolio cover for VetSys, Brazilian veterinary clinic management software. Straight-on refined white web application with deep navy narrow sidebar named 'VetSys', a teal accented agenda with heading 'Agenda da clínica', small patient avatar photos of a golden retriever and tabby cat in appointment rows, a patient record panel to the right with a small dog portrait. Pale blue studio backdrop, grounded soft shadow and crisp realistic UI, thoughtful editorial product photography, calm medical precision. Minimal Portuguese text, no fake statistics, no phone numbers, no people, no watermark. One complete screen and one modest patient card, app fills 80% of image, zero tilted perspective, no purple. This is a conceptual visual matching implemented agenda, patient records, stock and budgets.",
+    "tool": "image_gen (ferramenta integrada)",
+    "original": "originals/vetsys.png",
+    "web": "vetsys.webp"
+  },
+  {
+    "id": "radar",
+    "prompt": "Use case: product-mockup. One landscape 3:2 premium conceptual portfolio cover of 'Radar IA', a real Brazilian project collecting AI technology releases and community discussions. Deep black-blue elegant web app with narrow sidebar, a readable heading 'Radar de IA', a crisp feed of minimal white editorial news cards with small green and cobalt source tags, visible search bar, filters 'Oficial' and 'Comunidade'. Show an abstract concentric circular radar motif in a small right panel, not charts or fake metrics. Cobalt blue studio background, front-on complete screen with soft rich shadow. Editorial digital product showcase, precise typography, very few readable Portuguese words. No fabricated news headlines or companies, no people, no watermark, no purple. Application fills 80% of composition.",
+    "tool": "image_gen (ferramenta integrada)",
+    "original": "originals/radar.png",
+    "web": "radar.webp"
+  },
+  {
+    "id": "prospect",
+    "prompt": "Use case: product-mockup. Generate one landscape 3:2 premium conceptual project cover for 'JK Prospect', a Brazilian local prototype for business research and evidence-based lead scoring. White clean desktop web application with narrow dark green sidebar labelled 'JK Prospect', heading 'Pesquisar negócios', simple search box, 3 business list rows using generic names 'Negócio A', 'Negócio B', 'Negócio C', understated evidence tags and right detail panel titled 'Evidências'. Tiny outlined score ring with no made-up numbers. Soft sage green studio backdrop. Front-on sharp complete screen, subtle shadows, contemporary meticulous product photography look. No geographic map, no glowing AI brain, no promise of real AI, no people, no watermark, no purple. Sparse readable Portuguese text. Screen fills 80%.",
+    "tool": "image_gen (ferramenta integrada)",
+    "original": "originals/prospect.png",
+    "web": "prospect.webp"
+  },
+  {
+    "id": "acai",
+    "prompt": "Use case: product-mockup. Landscape 3:2 high-end editorial portfolio cover for Brazilian açaí ordering web app, 'Açaí Ki-Delícia'. Warm peach and pale butter studio ground with rich acai berry accents only inside the product imagery. Front-on white mobile shopping interface, full handset visible with heading 'Monte seu açaí', size choices and ingredient chips, beside a photoreal appetizing clear açaí cup filled with deep dark acai, banana, strawberry and granola. A small white checkout card alongside the phone labelled 'Seu pedido'. Soft natural studio light and tactile food photography, modern and clean, no fake stats, no extra logos, no people, no watermark. Phone and food fill 80% of image, completely legible layout with sparse Portuguese text, not a poster, no extra title outside device.",
+    "tool": "image_gen (ferramenta integrada)",
+    "original": "originals/acai.png",
+    "web": "acai.webp"
+  },
+  {
+    "id": "v7",
+    "prompt": "Use case: product-mockup. Generate one landscape 3:2 premium editorial portfolio cover for 'V7 Store', Brazilian men's fashion digital storefront. Straight-on large desktop e-commerce page, warm off-white background, restrained black typography with V7 wordmark, a large editorial crop of black and cream premium men's t-shirts on hangers, product grid below with simple apparel photos. A secondary narrow mobile screen neatly offset showing a shopping bag. Minimal Portuguese labels 'Coleção' and 'Sua sacola'. Soft warm grey studio backdrop, photographic shadows, sophisticated menswear catalog art direction, no invented brands or prices, no people, no watermark, no violet. Product screens occupy 80% of frame, complete edges, polished real screen detail.",
+    "tool": "image_gen (ferramenta integrada)",
+    "original": "originals/v7.png",
+    "web": "v7.webp"
+  }
+]

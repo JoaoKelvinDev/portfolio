@@ -1,61 +1,61 @@
 # João Kelvin — Portfólio
 
-Portfólio pessoal desenvolvido para apresentação de projetos, experiência prática e habilidades em Desenvolvimento Back-End.
+Portfólio renovado com oito projetos em destaque, oito complementares e uma página própria para cada um. Design em cinza e azul, temas claro e escuro, filtros por área, navegação para celular e animações com suporte à preferência por movimento reduzido.
 
-## Sobre
+## Abrir no Windows
 
-Sou estudante de Análise e Desenvolvimento de Sistemas com foco em desenvolvimento de APIs REST, integração entre sistemas e gerenciamento de bancos de dados utilizando Node.js, MySQL e MongoDB.
+Dê dois cliques em **`Abrir-Portfolio.cmd`**. O script inicia a prévia local e abre o navegador. Mantenha o terminal aberto; `Ctrl+C` encerra o servidor.
 
-Este portfólio reúne alguns dos meus principais projetos, experiências e tecnologias utilizadas durante minha jornada na área de tecnologia.
+Ou, nesta pasta, execute:
 
----
+```powershell
+npm.cmd start
+```
 
-## Tecnologias Utilizadas
+Abra **http://127.0.0.1:4173**. Requer Node.js 22 ou superior. Não é necessário instalar dependências. A prévia usa um servidor HTTP para carregar corretamente os módulos; abrir o HTML com `file://` limita essas funcionalidades.
 
-### Back-End
+## Conteúdo
 
-* Node.js
-* Express
-* Flask
+- Destaques: Sistema Veterinário, AutoClips AI, SEA, Reserva de Poltronas, Windows Optimizer Pro, Finance Hub, Radar de IA e Açaí Ki-Delícia.
+- Outros projetos: JK Prospect AI, V7 Store, User Management API, Data Analysis System, AI Trend Creator, Lar da Criança, Lembrete de Pagamentos e CorridaCerta.
+- Páginas com contexto, implementação, tecnologias, limitações e links públicos confirmados.
+- Habilidades organizadas em back-end, front-end, dados e automação.
+- Currículo de dezembro de 2026 disponível para download e contatos de LinkedIn, GitHub e e-mail.
 
-### Linguagens
+Experiência, formação e habilidades seguem o currículo de dezembro de 2026; os projetos, o código e a documentação de cada repositório.
 
-* JavaScript
-* Python
+## Editar e verificar
 
-### Banco de Dados
+| Arquivo | Finalidade |
+|---|---|
+| `index.html` | Apresentação, habilidades, trajetória e contato. |
+| `assets/projects/projects.json` | Dados dos projetos, tecnologias, links e estágio atual. |
+| `assets/portfolio.css` | Identidade visual e responsividade. |
+| `assets/portfolio.js` | Tema, filtros e complemento de acessibilidade da navegação. |
+| `scripts/build.cjs` | Geração dos cartões e das páginas em `projetos/`. |
+| `scripts/check.cjs` | Verificação de páginas, arquivos, âncoras, sintaxe e imagens. |
+| `scripts/http-check.cjs` | Verificação HTTP da prévia local e dos seus recursos. |
 
-* MySQL
-* MongoDB
-* Supabase
+Após editar os dados dos projetos:
 
-### Ferramentas
+```powershell
+npm.cmd run build
+npm.cmd run check
+node scripts/http-check.cjs
+```
 
-* Git
-* GitHub
-* Docker
-* Insomnia
-* Postman
-* Apidog
+O build não requer bibliotecas externas. O site é estático e pode ser servido diretamente por GitHub Pages.
 
-### Noção no Front-End 
+## Imagens e fontes
 
-* HTML
-* CSS
-* JavaScript
+As capas de AutoClips AI, Reserva de Poltronas, Windows Optimizer Pro e Finance Hub usam telas reais (`coverReal` no JSON). As outras seis foram geradas com IA para representar o escopo dos projetos. Os originais PNG, as versões WebP e os prompts completos estão em `assets/projects/`. O navegador escolhe a resolução adequada com `srcset`.
 
+Fontes e ícones são locais, com as respectivas licenças. O site não carrega JavaScript de CDNs.
 
----
+## Documentação e cópia anterior
 
+- [Origem do conteúdo, projetos e habilidades](docs/PROJETOS.md).
+- [Verificações e limitações](docs/VERIFICACAO.md).
+- Cópia do conteúdo anterior à renovação: `.backups/antes-da-renovacao-2026-11-18/`.
 
-## Acesso ao Portfólio
-
-🔗 https://joaokelvindev.github.io/portfolio/
-
----
-
-## Contato
-
-* LinkedIn: https://linkedin.com/in/joaokelvindev
-* GitHub: https://github.com/JoaoKelvinDev
-* Email: [jkelvindev@gmail.com](mailto:jkelvindev@gmail.com)
+As imagens anteriores e o PDF anterior do currículo foram preservados. A cópia de segurança inclui o `index.html` que já tinha alterações locais antes do início deste trabalho.

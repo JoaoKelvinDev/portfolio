@@ -1,0 +1,438 @@
+[
+  {
+    "id": "vetsys",
+    "name": "Sistema Veterinário",
+    "subtitle": "A rotina da clínica, conectada.",
+    "category": "fullstack",
+    "label": "Gestão · Aplicação full-stack",
+    "cover": "vetsys.webp",
+    "featured": true,
+    "summary": "Agenda, pacientes, prontuários, documentos e estoque para pequenas clínicas veterinárias.",
+    "stack": [
+      "Python",
+      "FastAPI",
+      "React",
+      "PostgreSQL",
+      "SQLAlchemy",
+      "Alembic",
+      "Supabase",
+      "Docker"
+    ],
+    "context": "A rotina de uma clínica passa por recepção, atendimento, prontuário e gestão. O sistema conecta essas áreas com permissões distintas para cada papel e isolamento dos dados por clínica.",
+    "implementation": [
+      "Cadastro de tutores e animais, agenda e acompanhamento de atendimentos.",
+      "Prontuário, anexos privados, documentos e exportação em PDF.",
+      "Orçamentos, lotes de estoque e controle financeiro básico manual.",
+      "API Python, frontend React, migrações e autenticação com controle de acesso."
+    ],
+    "status": "Demonstração publicada com dados fictícios e acesso individual. Mensagens e scribe utilizam provedores simulados. A tela de entrada local pode diferir da demonstração publicada.",
+    "repo": "https://github.com/JoaoKelvinDev/Clinica-Veterinaria",
+    "demo": "https://vetsys-demo.vercel.app",
+    "demoLabel": "Abrir demonstração",
+    "demoNote": "A demonstração requer um login individual fornecido pelo responsável.",
+    "source": "Sistema Veterinário"
+  },
+  {
+    "id": "autoclips",
+    "name": "AutoClips AI",
+    "subtitle": "Do vídeo longo ao corte publicado.",
+    "category": "automation",
+    "label": "Automação · Vídeo & IA",
+    "cover": "autoclips.webp",
+    "coverReal": true,
+    "featured": true,
+    "summary": "Encontra tendências, transforma vídeos longos em cortes verticais legendados e organiza a publicação.",
+    "stack": [
+      "Python",
+      "FastAPI",
+      "React",
+      "FFmpeg",
+      "faster-whisper",
+      "Piper TTS",
+      "Docker"
+    ],
+    "context": "Transformar um vídeo longo em cortes exige transcrever, escolher trechos, legendar e publicar. O AutoClips reúne essas etapas em um pipeline que roda localmente com ferramentas gratuitas.",
+    "implementation": [
+      "Radar de tendências e notícias com fontes identificadas.",
+      "Transcrição local com tempo por palavra e seleção dos melhores trechos.",
+      "Cortes 9:16 com legenda e tela de revisão antes da publicação.",
+      "Studio de vídeos animados com roteiro, narração e renderização.",
+      "Agenda com integração para TikTok e Kwai."
+    ],
+    "status": "Em uso local e em evolução. A publicação aberta no TikTok depende da auditoria da plataforma.",
+    "repo": "https://github.com/JoaoKelvinDev/autoclips-ai",
+    "source": "autoclips-ai"
+  },
+  {
+    "id": "sea",
+    "name": "SEA",
+    "subtitle": "Uma ideia falada vira atividade.",
+    "category": "fullstack",
+    "label": "Educação · Voz & IA",
+    "cover": "sea.webp",
+    "featured": true,
+    "summary": "Atividades criadas por voz, correção com apoio de IA e acompanhamento de alunos em uma plataforma educacional.",
+    "stack": [
+      "React",
+      "TypeScript",
+      "Supabase",
+      "Gemini",
+      "Deepgram",
+      "GitHub Actions"
+    ],
+    "context": "O professor precisa organizar turmas, preparar atividades e acompanhar a aprendizagem. O Sistema Educacional Avançado reúne essas rotinas com perfis de administrador, professor e aluno.",
+    "implementation": [
+      "Gravação de áudio com transcrição no servidor e geração de atividades com Gemini.",
+      "Turmas, prazos, banco de questões, avisos, chamada e acompanhamento de desempenho.",
+      "Permissões de administrador, professor e aluno aplicadas no banco com Row Level Security.",
+      "Testes de integração em um Supabase descartável, executados no GitHub Actions a cada push."
+    ],
+    "status": "Publicado, com acesso por login. Os recursos de voz e IA dependem da configuração dos serviços externos.",
+    "source": "PROJETO SEA/SEA",
+    "repo": "https://github.com/JoaoKelvinDev/SEA-Sistema-Educacional-Avancado",
+    "demo": "https://sea-sistema-educacional-avancado.vercel.app",
+    "demoLabel": "Abrir projeto"
+  },
+  {
+    "id": "reserva",
+    "name": "Reserva de Poltronas",
+    "subtitle": "Cada poltrona, uma única reserva.",
+    "category": "fullstack",
+    "label": "Transporte · Aplicação full-stack",
+    "cover": "reserva.webp",
+    "coverReal": true,
+    "featured": true,
+    "summary": "O passageiro escolhe a poltrona da van pelo celular e finaliza a reserva no WhatsApp.",
+    "stack": [
+      "React",
+      "TypeScript",
+      "Node.js",
+      "PostgreSQL",
+      "Express",
+      "Prisma"
+    ],
+    "context": "Reservas feitas só por conversa podem gerar conflito de lugares. O sistema mostra o mapa da van com a situação de cada poltrona e dá à atendente um painel para confirmar, cancelar e bloquear lugares.",
+    "implementation": [
+      "Mapa de poltronas voltado ao uso no celular.",
+      "Índice único parcial no PostgreSQL que impede vender a mesma poltrona duas vezes.",
+      "Painel administrativo com autenticação JWT.",
+      "API com validação de dados, limite de requisições e testes automatizados."
+    ],
+    "status": "Publicado, em preparação para o piloto com a empresa. O primeiro acesso pode demorar alguns segundos enquanto o servidor inicia.",
+    "repo": "https://github.com/JoaoKelvinDev/reserva-poltronas-van",
+    "demo": "https://reserva-poltronas-van.vercel.app",
+    "demoLabel": "Abrir projeto",
+    "source": "reserva-poltronas-van"
+  },
+  {
+    "id": "windows",
+    "name": "Windows Optimizer Pro",
+    "subtitle": "Otimizar sem perder o controle.",
+    "category": "desktop",
+    "label": "Desktop · Diagnóstico do Windows",
+    "cover": "windows.webp",
+    "coverReal": true,
+    "featured": true,
+    "summary": "Diagnóstico, limpeza e otimização do Windows com revisão prévia, histórico e reversão.",
+    "stack": [
+      "Python",
+      "React",
+      "TypeScript",
+      "SQLite",
+      "pywebview",
+      "pytest"
+    ],
+    "context": "Otimizadores costumam alterar o sistema sem explicar o motivo. Aqui, cada recomendação mostra evidências, risco e forma de reversão, e nada muda sem seleção e dupla confirmação.",
+    "implementation": [
+      "Monitoramento de CPU, memória, disco e processos.",
+      "Limpeza com quarentena de 7 dias para restaurar arquivos.",
+      "Controle de inicialização e serviços, com registro do estado anterior.",
+      "Privilégio de administrador isolado em um processo separado.",
+      "Relatórios em PDF, histórico e instalador próprio."
+    ],
+    "status": "Fases de diagnóstico, operações controladas, relatórios e instalador concluídas. Encerrar processos, desinstalar programas e esvaziar a Lixeira não podem ser desfeitos, e o aplicativo avisa antes.",
+    "repo": "https://github.com/JoaoKelvinDev/windows-optimizer-pro",
+    "source": "windows-optimizer-pro"
+  },
+  {
+    "id": "finance",
+    "name": "Finance Hub",
+    "subtitle": "As finanças em um só painel.",
+    "category": "fullstack",
+    "label": "Finanças · Aplicação full-stack",
+    "cover": "finance.webp",
+    "coverReal": true,
+    "featured": true,
+    "summary": "Painel financeiro pessoal com contas, cartões, orçamento e relatórios, sobre uma API própria.",
+    "stack": [
+      "FastAPI",
+      "React",
+      "TypeScript",
+      "PostgreSQL",
+      "Supabase",
+      "SQLAlchemy",
+      "Playwright"
+    ],
+    "context": "Contas, faturas parceladas e despesas da casa costumam ficar espalhadas. O Finance Hub reúne esses dados em um painel privado, de uso individual.",
+    "implementation": [
+      "Regras financeiras calculadas em centavos na API.",
+      "Cartões com compras parceladas, faturas e pagamento sem dupla contagem.",
+      "Dados acessados somente pela API, com RLS ativo no banco.",
+      "Relatórios em XLSX, PDF e CSV.",
+      "Testes de ponta a ponta com Playwright e verificação de acessibilidade."
+    ],
+    "status": "Em uso pessoal. O repositório é privado por envolver dados financeiros; a capa usa valores fictícios.",
+    "source": "personal financial center"
+  },
+  {
+    "id": "radar",
+    "name": "Radar de IA",
+    "subtitle": "Informação com origem e contexto.",
+    "category": "automation",
+    "label": "Automação · Coleta & curadoria",
+    "cover": "radar.webp",
+    "featured": true,
+    "summary": "Feed de lançamentos de IA e discussões da comunidade, com fontes e datas verificáveis.",
+    "stack": [
+      "Next.js",
+      "TypeScript",
+      "PostgreSQL",
+      "Drizzle ORM",
+      "Docker"
+    ],
+    "context": "Anúncios de produtos e discussões de comunidade têm naturezas diferentes. O Radar mantém essa distinção, mostra a origem de cada item e permite pesquisar o acervo coletado.",
+    "implementation": [
+      "Feed com busca, filtros e paginação por cursor.",
+      "Integrações com GitHub Releases e a API oficial do Hacker News.",
+      "Worker e fila persistente com tentativas e gravação idempotente.",
+      "Favoritos locais, preferências e administração protegida."
+    ],
+    "status": "Código e ambiente local implementados, com testes. A coleta em produção ainda está em configuração, por isso não há link de demonstração.",
+    "source": "Radar de IA e Tecnologia",
+    "repo": "https://github.com/JoaoKelvinDev/Signal-Watch"
+  },
+  {
+    "id": "acai",
+    "name": "Açaí Ki-Delícia",
+    "subtitle": "Do primeiro ingrediente ao pedido.",
+    "category": "frontend",
+    "label": "Comércio · Experiência mobile",
+    "cover": "acai.webp",
+    "featured": true,
+    "summary": "Cardápio digital com personalização de açaí, carrinho e encaminhamento do pedido ao WhatsApp.",
+    "stack": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Vite",
+      "Vitest"
+    ],
+    "context": "O cliente escolhe o tamanho, personaliza os ingredientes e revisa o pedido antes de abrir o WhatsApp. A interface foi organizada para que essa jornada funcione também no celular.",
+    "implementation": [
+      "Componentes e hooks separados por responsabilidade.",
+      "Personalização de produtos e gerenciamento do carrinho.",
+      "Conversão dos itens em uma mensagem estruturada para WhatsApp.",
+      "Interface responsiva e ambiente de testes com Vitest."
+    ],
+    "status": "Frontend de pedidos. O envio é confirmado pelo cliente no WhatsApp; a aplicação não processa pagamentos online.",
+    "repo": "https://github.com/JoaoKelvinDev/acai-site",
+    "demo": "https://acaikideliciapl.com.br",
+    "demoLabel": "Visitar o site",
+    "source": "acai-ki-delicia-digital-main"
+  },
+  {
+    "id": "prospect",
+    "name": "JK Prospect AI",
+    "subtitle": "Prospecção guiada por evidências.",
+    "category": "fullstack",
+    "label": "Produto · Pesquisa comercial",
+    "cover": "prospect.webp",
+    "featured": false,
+    "summary": "Pesquisa de negócios, inspeção de sites e pontuação comercial com justificativas por critério.",
+    "stack": [
+      "FastAPI",
+      "Python",
+      "React",
+      "TypeScript",
+      "Pydantic",
+      "HTTPX"
+    ],
+    "context": "Antes de sugerir uma solução comercial, é preciso registrar o que foi observado. O projeto organiza negócios, evidências e critérios de pontuação para tornar essa análise rastreável.",
+    "implementation": [
+      "Discovery com catálogo fictício e cadastro manual de negócios.",
+      "Inspeção de uma URL candidata e registro de evidências.",
+      "Pontuação de 0 a 100 com regras versionadas e justificativas.",
+      "Frontend integrado à API, com invalidação de análises após alterações."
+    ],
+    "status": "Protótipo local. O analisador de IA é simulado, sem LLM. Os registros ficam na memória da sessão; não há persistência, envio de mensagens ou descoberta real de estabelecimentos.",
+    "source": "jk-prospect-ai",
+    "repo": "https://github.com/JoaoKelvinDev/JK-ProspectAI"
+  },
+  {
+    "id": "v7",
+    "name": "V7 Store",
+    "subtitle": "Uma vitrine feita para explorar.",
+    "category": "frontend",
+    "label": "Comércio · Catálogo digital",
+    "cover": "v7.webp",
+    "featured": false,
+    "summary": "Catálogo de moda masculina com variantes, filtros, sacola persistente e checkout para WhatsApp.",
+    "stack": [
+      "React",
+      "TypeScript",
+      "Vite",
+      "Zustand",
+      "Tailwind CSS"
+    ],
+    "context": "O catálogo organiza peças, variantes e disponibilidade. O cliente monta a sacola, preenche os dados do pedido e pode revisar a mensagem antes de seguir para o WhatsApp.",
+    "implementation": [
+      "Rotas para catálogo, produto, carrinho e checkout.",
+      "Estado do carrinho com persistência no navegador.",
+      "Validação dos dados do pedido e tratamento de indisponibilidade.",
+      "Testes de navegação, filtros, persistência e encaminhamento simulado."
+    ],
+    "status": "Catálogo de demonstração com dados locais. Não possui backend, login ou pagamento online; os dados comerciais precisam de confirmação antes do uso real.",
+    "source": "V7 FREELANCER/v7-store",
+    "repo": "https://github.com/JoaoKelvinDev/V7-STORE",
+    "demo": "https://v7-store.vercel.app",
+    "demoLabel": "Abrir projeto"
+  },
+  {
+    "id": "user-api",
+    "name": "User Management API",
+    "category": "backend",
+    "label": "Back-end & autenticação",
+    "featured": false,
+    "summary": "API REST com cadastro, login, JWT e persistência relacional.",
+    "stack": [
+      "Node.js",
+      "Express",
+      "Sequelize",
+      "MySQL",
+      "JWT"
+    ],
+    "context": "API de gerenciamento de usuários com autenticação e autorização de rotas.",
+    "implementation": [
+      "Cadastro e login com hash de senhas usando bcrypt.",
+      "Autenticação com tokens JWT e proteção de rotas.",
+      "Integração com MySQL através do Sequelize."
+    ],
+    "status": "Projeto de API REST com organização modular.",
+    "repo": "https://github.com/JoaoKelvinDev/user-management-api",
+    "source": "Sistema de Gestao de Usuarios/user-management-api"
+  },
+  {
+    "id": "data-analysis",
+    "name": "Data Analysis System",
+    "category": "automation",
+    "label": "Dados & automação",
+    "featured": false,
+    "summary": "Consolidação de planilhas e geração de relatórios em uma aplicação desktop.",
+    "stack": [
+      "Python",
+      "Pandas",
+      "Tkinter"
+    ],
+    "context": "Ferramenta para consolidar dados e gerar relatórios automatizados a partir de planilhas.",
+    "implementation": [
+      "Tratamento de dados com Pandas.",
+      "Interface desktop construída com Tkinter.",
+      "Organização do processamento e das exportações em Python."
+    ],
+    "status": "Projeto local de análise e consolidação de dados.",
+    "repo": "https://github.com/JoaoKelvinDev/Data-Analysis-System.",
+    "source": "Data-Analysis-System"
+  },
+  {
+    "id": "trend",
+    "name": "AI Trend Creator",
+    "category": "backend",
+    "label": "IA & pipelines",
+    "featured": false,
+    "summary": "Pipeline local de descoberta, roteiros e produção de vídeos com revisão humana.",
+    "stack": [
+      "Python",
+      "FastAPI",
+      "Celery",
+      "Redis",
+      "FFmpeg",
+      "Ollama"
+    ],
+    "context": "Projeto de automação para organizar descoberta de tendências e produção de vídeos curtos em etapas, mantendo uma revisão humana antes da publicação.",
+    "implementation": [
+      "Estrutura de agentes, providers e orquestração de etapas.",
+      "Fila de trabalho com Celery e Redis.",
+      "Integrações previstas para modelos locais, narração e renderização FFmpeg."
+    ],
+    "status": "Projeto em desenvolvimento e de uso interno. A documentação define o pipeline; não foi verificado o funcionamento completo das integrações nesta renovação.",
+    "source": "AI Trend Creator"
+  },
+  {
+    "id": "lar",
+    "name": "Lar da Criança",
+    "category": "frontend",
+    "label": "Web & impacto social",
+    "featured": false,
+    "summary": "Site institucional para apresentar o trabalho e as iniciativas do Lar da Criança.",
+    "stack": [
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "context": "Site institucional com apresentação das atividades e informações do Lar da Criança.",
+    "implementation": [
+      "Interface responsiva desenvolvida com React e TypeScript.",
+      "Componentes de apresentação e navegação institucional."
+    ],
+    "status": "Site institucional com versão publicada no GitHub Pages.",
+    "repo": "https://github.com/JoaoKelvinDev/Lar-Da-Crianca",
+    "demo": "https://joaokelvindev.github.io/lar-da-crianca/",
+    "demoLabel": "Visitar o site",
+    "source": "lar-da-crianca"
+  },
+  {
+    "id": "lembrete",
+    "name": "Lembrete de Pagamentos",
+    "category": "backend",
+    "label": "Automação & organização",
+    "featured": false,
+    "summary": "Painel e CLI para organizar faturas, vencimentos e registros de pagamento.",
+    "stack": [
+      "Python",
+      "Flask",
+      "SQLite",
+      "Telegram"
+    ],
+    "context": "Ferramenta pessoal que compartilha os dados de faturas entre uma interface de navegador e uma CLI local.",
+    "implementation": [
+      "Cadastro de faturas e filtros por mês e situação.",
+      "Persistência local em SQLite e proteção CSRF no painel.",
+      "Integração com Telegram e tarefa agendada, dependentes de ativação."
+    ],
+    "status": "Painel local implementado. O bot e o envio real de mensagens ainda dependem de configuração; a tarefa de envio permanece desativada.",
+    "source": "Lembrete de pagamento"
+  },
+  {
+    "id": "corrida",
+    "name": "CorridaCerta",
+    "category": "fullstack",
+    "label": "Aplicação web",
+    "featured": false,
+    "summary": "Aplicação React com API Node.js, autenticação e persistência em MongoDB.",
+    "stack": [
+      "React",
+      "Node.js",
+      "Express",
+      "MongoDB",
+      "JWT"
+    ],
+    "context": "Projeto web com frontend React e backend Express separados.",
+    "implementation": [
+      "Interface React com integração HTTP via Axios.",
+      "Backend Express com autenticação JWT e hash de senhas.",
+      "Modelagem e persistência com Mongoose e MongoDB."
+    ],
+    "status": "Projeto local; não foi validada uma versão pública nesta renovação.",
+    "source": "CorridaCerta/corridacerta"
+  }
+]

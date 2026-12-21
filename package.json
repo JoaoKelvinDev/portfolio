@@ -1,0 +1,8 @@
+{
+  "name":"joao-kelvin-portfolio",
+  "version":"2.0.0",
+  "private":true,
+  "description":"Portfólio estático de João Kelvin, com projetos, habilidades e trajetória.",
+  "scripts":{"build":"node scripts/build.cjs","start":"node scripts/serve.cjs","check":"node scripts/check.cjs"},
+  "engines":{"node":">=22"}
+}

@@ -1,412 +1,164 @@
-<!DOCTYPE html>
-    <html lang="pt-BR" class="scroll-smooth">
-    <head>
-        <meta charset="utf-8" />
-        <meta name="viewport" content="width=device-width,initial-scale=1" />
-        <title>João Kelvin | backend developer</title>
-        <script src="https://cdn.tailwindcss.com"></script>
-        <script src="assets/script/script.js"></script>
-        <script src="https://unpkg.com/scrollreveal"></script>
-        <link rel="stylesheet" href="assets/Stylee/style.css">
-        <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css"/>
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
-    </head>
-
-    <body class="antialiased">
-
-        <nav class="fixed top-0 w-full z-50 bg-[#0a0a0a]/80 backdrop-blur-md border-b border-white/5">
-            <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
-                <span class="font-bold tracking-tighter text-sm sm:text-lg uppercase italic">João Kelvin</span>
-                
-                <!-- Menu Desktop -->
-                <div class="hidden md:flex gap-4 lg:gap-8 text-[10px] sm:text-[11px] font-bold uppercase tracking-widest text-zinc-500">
-                    <a href="#Inicio" class="nav-link hover:text-white transition">Inicio</a>
-                    <a href="#Jornada" class="nav-link hover:text-white transition">Jornada</a>
-                    <a href="#experiencia" class="nav-link hover:text-white transition">Experiência</a>
-                    <a href="#Habilidades" class="nav-link hover:text-white transition">Tecnologias</a>
-                    <a href="#Projetos" class="nav-link hover:text-white transition">Projetos</a>
-                    <a href="#Contato" class="nav-link hover:text-white transition">Contato</a> 
-                </div>
-        </nav>
-
-        <main class="max-w-6xl mx-auto px-4 sm:px-6 pt-20 sm:pt-40">
-            
-            <section id="Inicio" class="mb-12 sm:mb-20 reveal-bottom" style="scroll-margin-top:4rem;">
-                <div class="grid lg:grid-cols-[1.15fr_1fr] gap-10 lg:gap-16 items-center">
-                    <div>
-                        <div class="inline-flex items-center gap-2 mb-6 px-3 py-1.5 rounded-full border border-white/10 bg-white/5">
-                            <span class="relative flex h-1.5 w-1.5">
-                                <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75"></span>
-                                <span class="relative inline-flex rounded-full h-1.5 w-1.5 bg-green-400"></span>
-                            </span>
-                            <span class="text-[10px] font-bold uppercase tracking-widest text-zinc-400">Disponível para Estagiário, Júnior ou Jovem Aprendiz. </span>
-                        </div>
-
-                        <h1 class="text-2xl sm:text-4xl md:text-6xl font-extrabold tracking-tight mb-6 sm:mb-8 leading-[1.1]">
-                            Back-End em Node.js e Python. <br>
-                            <span class="text-zinc-500">Full-Stack quando o projeto exige.</span>
-                        </h1>
-                        <p class="text-base sm:text-lg md:text-xl text-zinc-400 max-w-2xl leading-relaxed mb-6 sm:mb-8 font-light italic">
-                            Crio APIs REST, automações e integrações entre sistemas com foco em performance e escalabilidade  do banco de dados ao React, cuido do ciclo completo quando é necessário.
-                        </p>
-
-                        <div class="flex flex-wrap gap-2 mb-8 sm:mb-10">
-                            <span class="text-[10px] font-bold uppercase tracking-widest text-zinc-500 border border-white/10 rounded-full px-3 py-1">Node.js</span>
-                            <span class="text-[10px] font-bold uppercase tracking-widest text-zinc-500 border border-white/10 rounded-full px-3 py-1">Python</span>
-                            <span class="text-[10px] font-bold uppercase tracking-widest text-zinc-500 border border-white/10 rounded-full px-3 py-1">Supabase</span>
-                            <span class="text-[10px] font-bold uppercase tracking-widest text-zinc-500 border border-white/10 rounded-full px-3 py-1">MongoDB</span>
-
-                        </div>
-
-                        <div class="flex flex-col sm:flex-row gap-3 sm:gap-4">
-                            <a href="mailto:jkelvindev@gmail.com" class="bg-white text-black px-4 sm:px-6 py-2 sm:py-3 font-bold text-xs sm:text-sm hover:bg-zinc-200 transition text-center">INICIAR PROJETO</a>
-                            <a href="https://github.com/JoaoKelvinDev" target="_blank" class="border border-white/10 px-4 sm:px-6 py-2 sm:py-3 font-bold text-xs sm:text-sm hover:bg-white/5 transition text-center">GITHUB</a>
-                        </div>
-                    </div>
-
-                   <div class="glass-card rounded-xl p-5 sm:p-6 font-mono text-[11px] sm:text-xs leading-relaxed border border-white/10 hidden sm:block">
-                        <div class="flex items-center gap-1.5 mb-4">
-                            <span class="w-2.5 h-2.5 rounded-full bg-red-500/60"></span>
-                            <span class="w-2.5 h-2.5 rounded-full bg-yellow-500/60"></span>
-                            <span class="w-2.5 h-2.5 rounded-full bg-green-500/60"></span>
-                            <span class="ml-2 text-zinc-600 text-[10px]">api.js</span>
-                        </div>
-                        <p><span class="text-blue-400">GET</span> <span class="text-zinc-300">/api/status</span></p>
-                        <p class="text-zinc-500">{</p>
-                        <p class="pl-4 text-zinc-500">"server": <span class="text-green-400">"online"</span>,</p>
-                        <p class="pl-4 text-zinc-500">"uptime": <span class="text-yellow-400">"127d"</span>,</p>
-                        <p class="pl-4 text-zinc-500">"stack": <span class="text-green-400">"Node.js + Python"</span></p>
-                        <p class="text-zinc-500">}</p>
-                    </div>
-                </div>
-            </section>
-
-            <section id="Jornada" class="mb-12 sm:mb-20 italic" style="scroll-margin-top:4rem;">
-                <div class="section-line"></div>
-                <h2 class="text-xs font-black uppercase tracking-[0.3em] text-zinc-600 mb-8 sm:mb-12 italic">Formação & Jornada</h2>
-                <div class="grid gap-4 sm:gap-6">
-                    <article class="glass-card p-4 sm:p-8 rounded-xl border-l-4 border-white/20 reveal-left">
-                        <div class="flex flex-col sm:flex-row justify-between sm:items-center mb-4">
-                            <h3 class="text-lg sm:text-xl font-bold text-white mb-2 sm:mb-0">Análise e Desenvolvimento de Sistemas</h3>
-                            <span class="text-[10px] font-bold tracking-widest text-zinc-500 uppercase whitespace-nowrap">Em Andamento</span>
-                        </div>
-                        <p class="text-xs sm:text-sm text-zinc-400 leading-relaxed">
-                            Foco em desenvolvimento back-end, bancos de dados, arquitetura de software e construção de aplicações escaláveis.
-                        </p>
-                    </article>
-
-                    <article class="glass-card p-4 sm:p-8 rounded-xl border-l-4 border-white/20 reveal-left" style="transition-delay: 200ms;">
-                        <div class="flex flex-col sm:flex-row justify-between sm:items-center mb-4">
-                            <h3 class="text-lg sm:text-xl font-bold text-white mb-2 sm:mb-0">Estagiário de TI – Grau Técnico Dirceu   </h3>
-                            <span class="text-[10px] font-bold tracking-widest text-zinc-500 uppercase whitespace-nowrap">Junho 2025 — Dezembro 2025</span>
-                        </div>
-                        <p class="text-xs sm:text-sm text-zinc-400 leading-relaxed">
-                            Estagiário de TI – Grau Técnico Dirceu. 
-                            Atuei no suporte técnico e na manutenção da infraestrutura de TI da instituição, realizando diagnóstico e resolução de problemas
-                            em computadores, sistemas e equipamentos. Também trabalhei com análise e organização de dados em Excel, elaborando relatórios e tratando 
-                            informações acadêmicas para apoiar processos internos. Além disso, participei do desenvolvimento de soluções web internas, incluindo a criação de uma
-                             plataforma para auxiliar na organização e gestão de uma feira institucional.
-                        </p>
-                    </article>
-                </div>
-            </section>
-
-            <section id="experiencia" class="mb-12 sm:mb-20" style="scroll-margin-top:4rem;">
-    <div class="grid sm:grid-cols-2 md:grid-cols-12 gap-8 sm:gap-12">
-        
-        <div class="sm:col-span-2 md:col-span-4">
-            <div class="section-line"></div>
-            <h2 class="text-xs font-black uppercase tracking-[0.3em] text-zinc-600 mb-6 sm:mb-8 italic">Core Tech Stack</h2>
-            <div class="space-y-3 sm:space-y-4 font-bold text-xs sm:text-sm">
-                <div class="flex justify-between border-b border-white/5 pb-2 group">
-                    <span class="text-zinc-500 italic group-hover:text-blue-400 transition-colors">Linguagens</span>
-                    <span class="text-right text-white">JavaScript • Python</span>
-                </div>
-                <div class="flex justify-between border-b border-white/5 pb-2 group">
-                    <span class="text-zinc-500 italic group-hover:text-blue-400 transition-colors">Back-end</span>
-                    <span class="text-right text-white">Node.js • Express • Flask</span>
-                </div>
-                <div class="flex justify-between border-b border-white/5 pb-2 group">
-                    <span class="text-zinc-500 italic group-hover:text-blue-400 transition-colors">Banco de Dados</span>
-                    <span class="text-right text-white">MySQL • MongoDB • SupaBase</span>
-                </div>
-                <div class="flex justify-between border-b border-white/5 pb-2 group">
-                    <span class="text-zinc-500 italic group-hover:text-blue-400 transition-colors">DevOps & Infra</span>
-                    <span class="text-right text-white">Docker • Git • GitHub Actions • Postman</span>
-                </div>
-                <div class="flex justify-between border-b border-white/5 pb-2 group">
-                    <span class="text-zinc-500 italic group-hover:text-blue-400 transition-colors">Automação</span>
-                    <span class="text-right text-white">n8n • IA Generativa</span>
-                </div>
-            </div>
-        </div>
-
-        <div class="sm:col-span-2 md:col-span-8">
-            <div class="section-line"></div>
-            <h2 class="text-xs font-black uppercase tracking-[0.3em] text-zinc-600 mb-6 sm:mb-8 italic">Sobre a Atuação</h2>
-            <p class="text-base sm:text-lg md:text-xl text-zinc-400 font-light leading-relaxed">
-                Desenvolvedor Back-End com foco na construção de APIs, integrações e automações.<span class="text-white font-medium">Trabalho com Node.js, Python, SQL e NoSQL </span> 
-                para desenvolver soluções seguras, escaláveis e bem estruturadas, aplicando boas práticas de arquitetura, organização de código e otimização de processos.
-            </p>
-        </div>
+<!doctype html>
+<html lang="pt-BR" data-type="software" data-radius="soft" data-ground="sky" data-buttons="solid" data-motion="live">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>João Kelvin — Desenvolvedor Full Stack</title>
+  <meta name="description" content="Portfólio de João Kelvin. Desenvolvedor Full Stack em Teresina, PI. Aplicações web, APIs, automações e agentes de IA com Python, TypeScript, Node.js e React.">
+  <meta name="page-type" content="software"><meta name="site-kind" content="software">
+  <meta name="theme-color" content="#eef0f3">
+  <meta property="og:title" content="João Kelvin — Desenvolvedor Full Stack">
+  <meta property="og:description" content="Desenvolvimento de software com Python, Node.js, TypeScript e React. Projetos, tecnologias e trajetória.">
+  <meta property="og:type" content="website"><meta property="og:locale" content="pt_BR">
+  <meta property="og:image" content="https://joaokelvindev.github.io/portfolio/assets/share.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://joaokelvindev.github.io/portfolio/">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preload" href="assets/fonts/urbanist-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/system.css">
+  <link rel="stylesheet" href="assets/ui/cards.css">
+  <link rel="stylesheet" href="assets/motion/motion.css">
+  <link rel="stylesheet" href="assets/layout/layout.css">
+  <link rel="stylesheet" href="assets/portfolio.css">
+  <script>try{const t=localStorage.getItem('jk-theme');if(t==='dark')document.documentElement.dataset.theme=t}catch{}document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+  <script defer src="assets/portfolio.js"></script>
+  <script type="module" src="assets/system.js"></script>
+  <script type="module" src="assets/layout/layout.js"></script>
+  <script type="module" src="assets/motion/motion.js"></script>
+</head>
+<body>
+<!-- cool-grey-cobalt / Urbanist / triptych / sky / nav-centre / footer-columns / close-type / surface-pairs / solid / initial -->
+<header class="nav nav--centre">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top">Pular para o conteúdo</a>
+    <a class="nav__logo" href="#top" aria-label="João Kelvin, início"><span class="jk-mark" aria-hidden="true">jk.</span><span>João Kelvin</span></a>
+    <nav class="nav__links" id="navigation" aria-label="Navegação principal">
+      <div class="nav__item"><a class="nav__link" href="#projetos">Projetos</a></div>
+      <div class="nav__item"><a class="nav__link" href="#habilidades">Habilidades</a></div>
+      <div class="nav__item"><a class="nav__link" href="#sobre">Sobre</a></div>
+      <div class="nav__item"><a class="nav__link" href="#contato">Contato</a></div>
+    </nav>
+    <div class="nav__actions">
+      <button class="theme-toggle" type="button" aria-label="Ativar tema escuro" aria-pressed="false"><svg class="theme-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 13A8.5 8.5 0 0 1 11 3.5 8.5 8.5 0 1 0 20.5 13Z"/></svg><svg class="theme-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></button>
+      <a class="btn btn--primary nav-contact" href="mailto:jkelvindev@gmail.com">Vamos conversar</a>
     </div>
-</section>
-
-            <section id="Habilidades" class="mb-12 sm:mb-20 reveal-bottom italic" style="scroll-margin-top:4rem;">
-                <div class="section-line"></div>
-                <h2 class="text-xs font-black uppercase tracking-[0.3em] text-zinc-600 mb-8 sm:mb-12 italic">Tecnologias</h2>
-                <div class="grid grid-cols-2 sm:grid-cols-5 md:grid-cols-5 gap-4 sm:gap-6 lg:gap-8">
-                    <div class="flex flex-col items-center group">
-                        <i class="devicon-nodejs-plain text-2xl sm:text-3xl md:text-4xl text-zinc-600 group-hover:text-green-500 transition"></i>
-                        <span class="text-[8px] sm:text-[10px] mt-1 sm:mt-2 font-bold text-zinc-500 text-center">NODE.JS</span>
-                    </div>
-                    <div class="flex flex-col items-center group">
-                        <i class="devicon-javascript-plain text-2xl sm:text-3xl md:text-4xl text-zinc-600 group-hover:text-yellow-500 transition"></i>
-                        <span class="text-[8px] sm:text-[10px] mt-1 sm:mt-2 font-bold text-zinc-500 text-center">JAVASCRIPT</span>
-                    </div>
-                    <div class="flex flex-col items-center group">
-                        <i class="devicon-python-plain text-2xl sm:text-3xl md:text-4xl text-zinc-600 group-hover:text-blue-500 transition"></i>
-                        <span class="text-[8px] sm:text-[10px] mt-1 sm:mt-2 font-bold text-zinc-500 text-center">PYTHON</span>
-                    </div>
-                    <div class="flex flex-col items-center group">
-                        <i class="devicon-flask-original text-2xl sm:text-3xl md:text-4xl text-zinc-600 group-hover:text-purple-500 transition"></i>
-                        <span class="text-[8px] sm:text-[10px] mt-1 sm:mt-2 font-bold text-zinc-500 text-center">FLASK</span>
-                    </div>
-
-                    <div class="flex flex-col items-center group">
-                        <i class="devicon-supabase-plain  text-2xl sm:text-3xl md:text-4xl text-zinc-600 group-hover:text-green-500 transition"></i>
-            <link rel="stylesheet" type='text/css' href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
-                        <span class="text-[8px] sm:text-[10px] mt-1 sm:mt-2 font-bold text-zinc-500 text-center">SUPABASE</span>
-                    </div>
-                    
-                        
-                    <div class="flex flex-col items-center group">
-                        <i class="devicon-mysql-plain text-2xl sm:text-3xl md:text-4xl text-zinc-600 group-hover:text-blue-400 transition"></i>
-                        <span class="text-[8px] sm:text-[10px] mt-1 sm:mt-2 font-bold text-zinc-500 text-center">MYSQL</span>
-                    </div>
-                    
-                    <div class="flex flex-col items-center group">
-                        <i class="devicon-mongodb-plain text-2xl sm:text-3xl md:text-4xl text-zinc-600 group-hover:text-green-600 transition"></i>
-                        <span class="text-[8px] sm:text-[10px] mt-1 sm:mt-2 font-bold text-zinc-500 text-center">MONGODB</span>
-                    </div>  
-                    <div class="flex flex-col items-center group">
-                        <i class="devicon-docker-plain text-2xl sm:text-3xl md:text-4xl text-zinc-600 group-hover:text-blue-500 transition"></i>
-                        <span class="text-[8px] sm:text-[10px] mt-1 sm:mt-2 font-bold text-zinc-500 text-center">DOCKER</span>
-                    </div>
-                    <div class="flex flex-col items-center group">
-                        <i class="devicon-git-plain text-2xl sm:text-3xl md:text-4xl text-zinc-600 group-hover:text-orange-500 transition"></i>
-                        <span class="text-[8px] sm:text-[10px] mt-1 sm:mt-2 font-bold text-zinc-500 text-center">GIT</span>
-                    </div>
-                     <div class="flex flex-col items-center group">
-                        <i class="devicon-github-plain text-2xl sm:text-3xl md:text-4xl text-zinc-600 group-hover:text-orange-500 transition"></i>
-                        <span class="text-[8px] sm:text-[10px] mt-1 sm:mt-2 font-bold text-zinc-500 text-center">GITHUB</span>
-                    </div>
-                </div>
-            </section>
-
-                <section id="Projetos" class="mb-12 sm:mb-20" style="scroll-margin-top:4rem;">
-    <div class="section-line"></div>
-    <h2 class="text-xs font-black uppercase tracking-[0.3em] text-zinc-600 mb-8 sm:mb-12 italic">Projetos</h2>
-    
-    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4 sm:gap-6">
-
-        <article class="glass-card rounded-xl overflow-hidden flex flex-col reveal-bottom group border border-blue-500/20">
-            <div class="relative h-40 sm:h-48 overflow-hidden bg-gradient-to-br from-blue-950/40 via-[#0a0a0a] to-[#0a0a0a] flex items-center justify-center">
-                <img src="assets/IMG PROJETOS/sea-logo.jpg" alt="SEA Logo">
-                <span class="absolute top-3 right-3 text-[9px] font-bold uppercase tracking-widest bg-blue-500/15 text-blue-300 border border-blue-500/30 rounded-full px-2.5 py-1">Startup Piauí</span>
-            </div>
-            <div class="p-4 sm:p-6 flex-1 flex flex-col">
-                <h3 class="font-bold text-base sm:text-lg mb-2 group-hover:text-blue-400 transition-colors">SEA - Sistema Educacional Avançado</h3>
-                <p class="text-[11px] sm:text-xs text-zinc-500 mb-4 flex-1 leading-relaxed">Professores enfrentam sobrecarga de trabalho  múltiplas turmas, tarefas administrativas e pouco tempo para criar atividades de qualidade  o que resulta em menor acompanhamento individual de alunos com dificuldade.</p>
-                <p class="text-[11px] sm:text-xs text-zinc-500 mb-4 flex-1 leading-relaxed">O SEA resolve isso combinando reconhecimento de voz e IA generativa: o professor descreve por voz o que precisa e recebe, em segundos, uma atividade pedagógica completa  incluindo correção automática de dissertativas e identificação das dificuldades da turma.</p>
-                <p class="text-[11px] sm:text-xs text-zinc-500 mb-4 flex-1 leading-relaxed">Desenvolvida com React/TypeScript,Deploy na Vercel e Supabase como banco de dados. IA generativa (Deepgram + Gemini).</p>
-                <span class="text-[9px] sm:text-[10px] font-bold border border-blue-500/30 text-blue-300 py-2 text-center uppercase tracking-widest rounded">Em qualificação — Startup Piauí</span>
-            </div>
-        </article>
-
-        <article class="glass-card rounded-xl overflow-hidden flex flex-col reveal-bottom group">
-            <div class="relative h-40 sm:h-48 overflow-hidden bg-[#0f0f0f] flex items-center justify-center p-2">
-
-                <img src="assets/IMG PROJETOS/hero-children.jpg" alt="Lar da Criança" 
-                     class="h-100 w-100 object-cover opacity-80 group-hover:opacity-100 group-hover:scale-110 transition-all duration-700">
-                <div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
-            </div>
-            <div class="p-4 sm:p-6 flex-1 flex flex-col">
-                <h3 class="font-bold text-base sm:text-lg mb-2 group-hover:text-blue-400 transition-colors">Lar da Criança</h3>
-                <p class="text-[11px] sm:text-xs text-zinc-500 mb-4 flex-1 leading-relaxed">Plataforma web voltada para arrecadação e divulgação de ações sociais, com foco em acessibilidade e experiência do usuário.</p>
-                <p class="text-[11px] sm:text-xs text-zinc-500 mb-4 flex-1 leading-relaxed">Desenvolvida com React, TypeScript e Tailwind CSS. Utilizei IA generativa para acelerar a prototipação e o desenvolvimento, realizando manualmente a implementação, customização e validação das funcionalidades.</p>
-                <a href="https://github.com/JoaoKelvinDev/Lar-Da-Crianca" target="_blank" 
-                   class="text-[9px] sm:text-[10px] font-bold border border-white/10 py-2 text-center hover:bg-white hover:text-black transition-all uppercase tracking-widest">Ver no GitHub</a>
-                   <a href="https://joaokelvindev.github.io/lar-da-crianca/" target="_blank" 
-                   class="text-[9px] sm:text-[10px] font-bold border border-white/10 py-2 text-center hover:bg-white hover:text-black transition-all uppercase tracking-widest">Ver Site</a>
-            </div>
-        </article>
-
-       
-        <article class="glass-card rounded-xl overflow-hidden flex flex-col reveal-bottom group">
-    <div class="relative h-48 overflow-hidden bg-[#0a0a0a]">
-        
-        <img src="assets/IMG PROJETOS/Sistemade analise.png" 
-             alt="Data Analysis System" 
-             class="h-100 w-100 object-cover opacity-80 group-hover:opacity-100 group-hover:scale-110 transition-all duration-700">        
-        
-        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-60 group-hover:opacity-40 transition-opacity"></div>
-    </div>
-    <div class="p-6 flex-1 flex flex-col">
-        <div class="flex items-center gap-2 mb-2">
-            <h3 class="font-bold text-lg group-hover:text-blue-400 transition-colors uppercase tracking-tight">Data Analysis System</h3>
+    <button class="nav__toggle" type="button" aria-controls="navigation" aria-expanded="false" aria-label="Abrir menu de navegação"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6"/></svg></button>
+  </div>
+</header>
+<main id="top">
+  <section class="hero hero--triptych" data-enter aria-labelledby="hero-h">
+    <div class="wrap"><div class="hero-text grid hero__grid">
+      <div class="span-3 hero-intro">
+        <p class="hero-kicker">16 projetos de software</p>
+        <h1 id="hero-h">Software,<br> da API à<br> interface.</h1>
+        <p class="hero__lead">Sou João Kelvin, desenvolvedor full stack. Crio aplicações web, APIs e automações com Python, TypeScript e React.</p>
+        <p class="hero-signature">Back-end como base.<br>Experiência como parte da entrega.</p>
+      </div>
+      <div class="ly-collage span-6 start-4" data-enter-media aria-label="Seleção visual dos projetos SEA, Sistema Veterinário e Açaí Ki-Delícia">
+        <div class="ly-collage__set is-on">
+          <a href="projetos/sea.html" class="ly-piece hero-sea m-zoom" aria-label="Conhecer o projeto SEA"><img src="assets/projects/sea.webp" srcset="assets/projects/sea-160.webp 160w, assets/projects/sea-240.webp 240w, assets/projects/sea-480.webp 480w, assets/projects/sea-800.webp 800w, assets/projects/sea.webp 1200w" sizes="(max-width:1023px) 85vw, 42vw" width="1200" height="800" alt="Capa conceitual do SEA, com criação de atividade por voz" fetchpriority="high" decoding="async"></a>
+          <a href="projetos/vetsys.html" class="ly-piece hero-vet m-zoom" aria-label="Conhecer o Sistema Veterinário"><img src="assets/projects/vetsys.webp" srcset="assets/projects/vetsys-160.webp 160w, assets/projects/vetsys-240.webp 240w, assets/projects/vetsys-480.webp 480w, assets/projects/vetsys-800.webp 800w, assets/projects/vetsys.webp 1200w" sizes="(max-width:1023px) 56vw, 28vw" width="1200" height="800" alt="Capa conceitual do sistema de agenda e prontuário veterinário" decoding="async"></a>
+          <a href="projetos/acai.html" class="ly-piece hero-acai m-zoom" aria-label="Conhecer o Açaí Ki-Delícia"><img src="assets/projects/acai.webp" srcset="assets/projects/acai-160.webp 160w, assets/projects/acai-240.webp 240w, assets/projects/acai-480.webp 480w, assets/projects/acai-800.webp 800w, assets/projects/acai.webp 1200w" sizes="(max-width:639px) 73vw, (max-width:1023px) 60vw, 29vw" width="1200" height="800" alt="Capa conceitual do cardápio de açaí e personalização de pedidos" decoding="async"></a>
         </div>
-        <p class="text-[11px] text-zinc-500 mb-4 flex-1 italic leading-relaxed">
-           Sistema de automação para processamento e análise de dados provenientes de planilhas, realizando tratamento de informações, geração automática de relatórios em PDF e consolidação de resultados. Desenvolvido para reduzir o trabalho manual, aumentar a produtividade e melhorar a visualização dos dados.
-        </p>
-        <a href="https://github.com/JoaoKelvinDev/Data-Analysis-System." target="_blank" class="text-[10px] font-bold border border-white/10 py-2 text-center hover:bg-white hover:text-black transition uppercase tracking-widest">Ver no GitHub</a>
-    </div>
+      </div>
+      <div class="hero__cta span-3 start-10"><div class="hero-actions"><a class="btn btn--primary" href="mailto:jkelvindev@gmail.com">Vamos conversar</a><a class="btn btn--secondary" href="#projetos">Ver projetos</a><span class="hero-note">Explore o trabalho<br>e o código por trás dele.</span></div></div>
+    </div></div>
+  </section>
+
+  <section id="projetos" class="projects-section" style="--h:2" aria-labelledby="projects-h">
+    <div class="wrap">
+      <div class="section-heading"><div><h2 id="projects-h">Projetos selecionados<span class="title-dot">.</span></h2><p class="section-lead">Problemas diferentes. Software construído em cada contexto.</p></div><span class="section-meta">Web · Automação · Desktop</span></div>
+      <div class="project-toolbar"><div class="filters" role="group" aria-label="Filtrar projetos por área" hidden><button type="button" class="filter is-active" data-filter="all" aria-pressed="true">Todos</button><button type="button" class="filter" data-filter="fullstack" aria-pressed="false">Full-stack</button><button type="button" class="filter" data-filter="frontend" aria-pressed="false">Front-end</button><button type="button" class="filter" data-filter="automation" aria-pressed="false">Automação & IA</button><button type="button" class="filter" data-filter="desktop" aria-pressed="false">Desktop</button></div><p class="project-count" role="status" aria-live="polite">8 projetos</p></div>
+      <div class="project-grid">
+        <!-- PROJECT_CARDS_START -->
+<article class="card project-card" data-category="fullstack"><a class="project-card-link" href="projetos/vetsys.html" aria-label="Conhecer Sistema Veterinário">
+ <div class="project-image m-zoom"><img src="assets/projects/vetsys.webp" srcset="assets/projects/vetsys-160.webp 160w, assets/projects/vetsys-240.webp 240w, assets/projects/vetsys-480.webp 480w, assets/projects/vetsys-800.webp 800w, assets/projects/vetsys.webp 1200w" sizes="(min-width:1440px) 628px, (min-width:1024px) calc((100vw - 184px) / 2), (min-width:640px) calc((100vw - 120px) / 2), calc(100vw - 48px)" alt="Capa conceitual do projeto Sistema Veterinário" width="1200" height="800" loading="lazy" decoding="async"></div>
+ <div class="project-body"><div class="project-meta"><span>Gestão · Aplicação full-stack</span><span class="project-open" aria-hidden="true">+</span></div><h3>Sistema Veterinário</h3><p>Agenda, pacientes, prontuários, documentos e estoque para pequenas clínicas veterinárias.</p><div class="project-stack"><span>Python</span><span>FastAPI</span><span>React</span><span>PostgreSQL</span></div></div></a>
 </article>
-        
-
-
-        <article class="glass-card rounded-xl overflow-hidden flex flex-col reveal-bottom group">
-    <div class="relative h-48 overflow-hidden bg-[#0a0a0a]">
-        
-        <img src="assets/IMG PROJETOS/user-management-api.png" 
-             alt="User Management API" 
-             class="w-full h-full object-cover opacity-80 group-hover:opacity-100 group-hover:scale-110 transition-all duration-700">        
-        
-        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-60 group-hover:opacity-40 transition-opacity"></div>
-    </div>
-
-    <div class="p-6 flex-1 flex flex-col">
-        <div class="flex items-center gap-2 mb-2">
-            <h3 class="font-bold text-lg group-hover:text-blue-400 transition-colors">User Management API</h3>
-        </div>
-        <p class="text-[11px] text-zinc-500 mb-4 flex-1 italic leading-relaxed">
-            API REST para gestão de usuários com autenticação e autorização baseada em JWT. Implementa registro, login, proteção de rotas, hash de senhas com bcrypt e integração com banco de dados relacional através do Sequelize. O projeto segue arquitetura modular e padrões REST, priorizando segurança, manutenção e escalabilidade.
-        </p>
-        <a href="https://github.com/JoaoKelvinDev/user-management-api" target="_blank" class="text-[10px] font-bold border border-white/10 py-2 text-center hover:bg-white hover:text-black transition uppercase tracking-widest">Ver no GitHub</a>
-    </div>
+<article class="card project-card" data-category="automation"><a class="project-card-link" href="projetos/autoclips.html" aria-label="Conhecer AutoClips AI">
+ <div class="project-image m-zoom"><img src="assets/projects/autoclips.webp" srcset="assets/projects/autoclips-160.webp 160w, assets/projects/autoclips-240.webp 240w, assets/projects/autoclips-480.webp 480w, assets/projects/autoclips-800.webp 800w, assets/projects/autoclips.webp 1200w" sizes="(min-width:1440px) 628px, (min-width:1024px) calc((100vw - 184px) / 2), (min-width:640px) calc((100vw - 120px) / 2), calc(100vw - 48px)" alt="Tela do projeto AutoClips AI" width="1200" height="800" loading="lazy" decoding="async"></div>
+ <div class="project-body"><div class="project-meta"><span>Automação · Vídeo &amp; IA</span><span class="project-open" aria-hidden="true">+</span></div><h3>AutoClips AI</h3><p>Encontra tendências, transforma vídeos longos em cortes verticais legendados e organiza a publicação.</p><div class="project-stack"><span>Python</span><span>FastAPI</span><span>React</span><span>FFmpeg</span></div></div></a>
 </article>
-
-<article class="glass-card rounded-xl overflow-hidden flex flex-col reveal-bottom italic group">
-            <div class="relative h-40 sm:h-48 overflow-hidden bg-[#0f0f0f] flex items-center justify-center p-2">
-
-                <img src="assets/IMG PROJETOS/açaikideliciapl.png" alt="AçaiKiDeliciaPL" 
-                     class="h-100 w-100 object-cover opacity-80 group-hover:opacity-100 group-hover:scale-110 transition-all duration-700">
-                <div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
-            </div>
-            <div class="p-4 sm:p-6 flex-1 flex flex-col">
-                <h3 class="font-bold text-base sm:text-lg mb-2 group-hover:text-blue-400 transition-colors">AçaiKiDeliciaPL</h3>
-                <p class="text-[11px] sm:text-xs text-zinc-500 mb-4 flex-1 leading-relaxed">Plataforma web para pedidos online de açaí com personalização de produtos e integração via WhatsApp. Desenvolvida com foco em experiência do usuário, responsividade e usabilidade, proporcionando um processo de compra simples e intuitivo em diferentes dispositivos.</p>
-                <p class="text-[11px] sm:text-xs text-zinc-500 mb-4 flex-1 leading-relaxed">O projeto foi desenvolvido utilizando TypeScript e Tailwind CSS, com apoio de IA generativa para acelerar a prototipação e o refinamento da interface, mantendo a implementação, personalização e adaptação das funcionalidades sob minha responsabilidade.</p>
-                <p class="text-[11px] sm:text-xs text-zinc-500 mb-4 flex-1 leading-relaxed">Como evolução futura, está prevista a implementação de uma API REST para gerenciamento de pedidos, controle de estoque e painel administrativo.</p>
-                <a href="https://github.com/JoaoKelvinDev/acai-site" target="_blank" 
-                   class="text-[9px] sm:text-[10px] font-bold border border-white/10 py-2 text-center hover:bg-white hover:text-black transition-all uppercase tracking-widest">Ver no GitHub</a>
-                   <a href="https://acaikideliciapl.com.br" target="_blank" 
-                   class="text-[9px] sm:text-[10px] font-bold border border-white/10 py-2 text-center hover:bg-white hover:text-black transition-all uppercase tracking-widest">Ver Site</a>
-            </div>
-        </article>
-
-
+<article class="card project-card" data-category="fullstack"><a class="project-card-link" href="projetos/sea.html" aria-label="Conhecer SEA">
+ <div class="project-image m-zoom"><img src="assets/projects/sea.webp" srcset="assets/projects/sea-160.webp 160w, assets/projects/sea-240.webp 240w, assets/projects/sea-480.webp 480w, assets/projects/sea-800.webp 800w, assets/projects/sea.webp 1200w" sizes="(min-width:1440px) 628px, (min-width:1024px) calc((100vw - 184px) / 2), (min-width:640px) calc((100vw - 120px) / 2), calc(100vw - 48px)" alt="Capa conceitual do projeto SEA" width="1200" height="800" loading="lazy" decoding="async"></div>
+ <div class="project-body"><div class="project-meta"><span>Educação · Voz &amp; IA</span><span class="project-open" aria-hidden="true">+</span></div><h3>SEA</h3><p>Atividades criadas por voz, correção com apoio de IA e acompanhamento de alunos em uma plataforma educacional.</p><div class="project-stack"><span>React</span><span>TypeScript</span><span>Supabase</span><span>Gemini</span></div></div></a>
+</article>
+<article class="card project-card" data-category="fullstack"><a class="project-card-link" href="projetos/reserva.html" aria-label="Conhecer Reserva de Poltronas">
+ <div class="project-image m-zoom"><img src="assets/projects/reserva.webp" srcset="assets/projects/reserva-160.webp 160w, assets/projects/reserva-240.webp 240w, assets/projects/reserva-480.webp 480w, assets/projects/reserva-800.webp 800w, assets/projects/reserva.webp 1200w" sizes="(min-width:1440px) 628px, (min-width:1024px) calc((100vw - 184px) / 2), (min-width:640px) calc((100vw - 120px) / 2), calc(100vw - 48px)" alt="Tela do projeto Reserva de Poltronas" width="1200" height="800" loading="lazy" decoding="async"></div>
+ <div class="project-body"><div class="project-meta"><span>Transporte · Aplicação full-stack</span><span class="project-open" aria-hidden="true">+</span></div><h3>Reserva de Poltronas</h3><p>O passageiro escolhe a poltrona da van pelo celular e finaliza a reserva no WhatsApp.</p><div class="project-stack"><span>React</span><span>TypeScript</span><span>Node.js</span><span>PostgreSQL</span></div></div></a>
+</article>
+<article class="card project-card" data-category="desktop"><a class="project-card-link" href="projetos/windows.html" aria-label="Conhecer Windows Optimizer Pro">
+ <div class="project-image m-zoom"><img src="assets/projects/windows.webp" srcset="assets/projects/windows-160.webp 160w, assets/projects/windows-240.webp 240w, assets/projects/windows-480.webp 480w, assets/projects/windows-800.webp 800w, assets/projects/windows.webp 1200w" sizes="(min-width:1440px) 628px, (min-width:1024px) calc((100vw - 184px) / 2), (min-width:640px) calc((100vw - 120px) / 2), calc(100vw - 48px)" alt="Tela do projeto Windows Optimizer Pro" width="1200" height="800" loading="lazy" decoding="async"></div>
+ <div class="project-body"><div class="project-meta"><span>Desktop · Diagnóstico do Windows</span><span class="project-open" aria-hidden="true">+</span></div><h3>Windows Optimizer Pro</h3><p>Diagnóstico, limpeza e otimização do Windows com revisão prévia, histórico e reversão.</p><div class="project-stack"><span>Python</span><span>React</span><span>TypeScript</span><span>SQLite</span></div></div></a>
+</article>
+<article class="card project-card" data-category="fullstack"><a class="project-card-link" href="projetos/finance.html" aria-label="Conhecer Finance Hub">
+ <div class="project-image m-zoom"><img src="assets/projects/finance.webp" srcset="assets/projects/finance-160.webp 160w, assets/projects/finance-240.webp 240w, assets/projects/finance-480.webp 480w, assets/projects/finance-800.webp 800w, assets/projects/finance.webp 1200w" sizes="(min-width:1440px) 628px, (min-width:1024px) calc((100vw - 184px) / 2), (min-width:640px) calc((100vw - 120px) / 2), calc(100vw - 48px)" alt="Tela do projeto Finance Hub" width="1200" height="800" loading="lazy" decoding="async"></div>
+ <div class="project-body"><div class="project-meta"><span>Finanças · Aplicação full-stack</span><span class="project-open" aria-hidden="true">+</span></div><h3>Finance Hub</h3><p>Painel financeiro pessoal com contas, cartões, orçamento e relatórios, sobre uma API própria.</p><div class="project-stack"><span>FastAPI</span><span>React</span><span>TypeScript</span><span>PostgreSQL</span></div></div></a>
+</article>
+<article class="card project-card" data-category="automation"><a class="project-card-link" href="projetos/radar.html" aria-label="Conhecer Radar de IA">
+ <div class="project-image m-zoom"><img src="assets/projects/radar.webp" srcset="assets/projects/radar-160.webp 160w, assets/projects/radar-240.webp 240w, assets/projects/radar-480.webp 480w, assets/projects/radar-800.webp 800w, assets/projects/radar.webp 1200w" sizes="(min-width:1440px) 628px, (min-width:1024px) calc((100vw - 184px) / 2), (min-width:640px) calc((100vw - 120px) / 2), calc(100vw - 48px)" alt="Capa conceitual do projeto Radar de IA" width="1200" height="800" loading="lazy" decoding="async"></div>
+ <div class="project-body"><div class="project-meta"><span>Automação · Coleta &amp; curadoria</span><span class="project-open" aria-hidden="true">+</span></div><h3>Radar de IA</h3><p>Feed de lançamentos de IA e discussões da comunidade, com fontes e datas verificáveis.</p><div class="project-stack"><span>Next.js</span><span>TypeScript</span><span>PostgreSQL</span><span>Drizzle ORM</span></div></div></a>
+</article>
+<article class="card project-card" data-category="frontend"><a class="project-card-link" href="projetos/acai.html" aria-label="Conhecer Açaí Ki-Delícia">
+ <div class="project-image m-zoom"><img src="assets/projects/acai.webp" srcset="assets/projects/acai-160.webp 160w, assets/projects/acai-240.webp 240w, assets/projects/acai-480.webp 480w, assets/projects/acai-800.webp 800w, assets/projects/acai.webp 1200w" sizes="(min-width:1440px) 628px, (min-width:1024px) calc((100vw - 184px) / 2), (min-width:640px) calc((100vw - 120px) / 2), calc(100vw - 48px)" alt="Capa conceitual do projeto Açaí Ki-Delícia" width="1200" height="800" loading="lazy" decoding="async"></div>
+ <div class="project-body"><div class="project-meta"><span>Comércio · Experiência mobile</span><span class="project-open" aria-hidden="true">+</span></div><h3>Açaí Ki-Delícia</h3><p>Cardápio digital com personalização de açaí, carrinho e encaminhamento do pedido ao WhatsApp.</p><div class="project-stack"><span>React</span><span>TypeScript</span><span>Tailwind CSS</span><span>Vite</span></div></div></a>
+</article>
+<!-- PROJECT_CARDS_END -->
+      </div>
+      <a href="#laboratorio" class="link archive-link">Conhecer outros projetos</a>
     </div>
-</section>  
-<section id="Contato" class="mb-12 sm:mb-20 pb-24 reveal-bottom italic relative" style="scroll-margin-top:4rem;">
-    <div class="absolute -top-24 -right-24 w-96 h-96 bg-blue-600/10 rounded-full blur-[120px] pointer-events-none"></div>
-    <div class="absolute -bottom-24 -left-24 w-96 h-96 bg-zinc-600/5 rounded-full blur-[120px] pointer-events-none"></div>
+  </section>
 
-    <div class="section-line"></div>
-    
-    <div class="grid lg:grid-cols-2 gap-16 items-center">
-        <div>
-            <h2 class="text-[10px] font-black uppercase tracking-[0.4em] text-blue-500 mb-6 italic">Entre em Contato</h2>
-            <h3 class="text-5xl md:text-7xl font-bold tracking-tighter mb-8 leading-[0.9]">
-                Desenvolvimento   <br>
-                <span class="text-white/20 hover:text-white/40 transition-colors cursor-default"> & Colaboração</span>
-            </h3>
-            <p class="text-zinc-400 text-sm max-w-xs leading-relaxed italic">
-                Vamos discutir projetos, soluções técnicas ou parcerias.
-            </p>
-        </div>
-
-        <div class="space-y-4">
-            
-            <a href="assets/files/João Kelvin  - Currículo.pdf" download 
-               class="flex items-center justify-between p-1 bg-gradient-to-r from-blue-600 to-transparent rounded-full group hover:scale-[1.02] transition-transform duration-300">
-                <div class="bg-[#0a0a0a] w-full h-full p-4 rounded-full flex items-center justify-between px-8">
-                    <span class="text-xs font-black uppercase tracking-widest group-hover:text-blue-400 transition-colors">VER TRAJETÓRIA TÉCNICA</span>
-                    <i class="fa-solid fa-file-arrow-down text-blue-500"></i>
-                </div>
-            </a>
-
-            <div class="grid grid-cols-1 gap-4 mt-8">
-                <a href="https://www.linkedin.com/in/joaokelvindev" target="_blank" 
-                   class="glass-card p-6 rounded-2xl flex items-center justify-between group hover:bg-white/5 transition-all duration-500 border-l-2 border-l-transparent hover:border-l-blue-500">
-                    <div class="flex items-center gap-5">
-                        <div class="w-12 h-12 rounded-xl bg-zinc-900 flex items-center justify-center border border-white/5 group-hover:border-blue-500/30 transition-all">
-                            <i class="fa-brands fa-linkedin-in text-zinc-500 group-hover:text-blue-400"></i>
-                        </div>
-                        <div>
-                            <p class="text-[10px] font-black text-zinc-600 uppercase">LinkedIn</p>
-                            <p class="text-white font-bold tracking-tight">JoãoKelvinDev</p>
-                        </div>
-                    </div>
-                    <i class="fa-solid fa-arrow-up-right-from-square text-[10px] text-zinc-800 group-hover:text-white transition-colors"></i>
-                </a>
-
-                <a href="https://github.com/JoaoKelvinDev" target="_blank" 
-                   class="glass-card p-6 rounded-2xl flex items-center justify-between group hover:bg-white/5 transition-all duration-500 border-l-2 border-l-transparent hover:border-l-white">
-                    <div class="flex items-center gap-5">
-                        <div class="w-12 h-12 rounded-xl bg-zinc-900 flex items-center justify-center border border-white/5 group-hover:border-white/30 transition-all">
-                            <i class="fa-brands fa-github text-zinc-500 group-hover:text-white"></i>
-                        </div>
-                        <div>
-                            <p class="text-[10px] font-black text-zinc-600 uppercase">GitHub</p>
-                            <p class="text-white font-bold tracking-tight">JoãoKelvinDev</p>
-                        </div>
-                    </div>
-                    <i class="fa-solid fa-arrow-up-right-from-square text-[10px] text-zinc-800 group-hover:text-white transition-colors"></i>
-                </a>
-
-                <a href="mailto:jkelvindev@gmail.com" 
-                   class="glass-card p-6 rounded-2xl flex items-center justify-between group hover:bg-white/5 transition-all duration-500 border-l-2 border-l-transparent hover:border-l-blue-400">
-                    <div class="flex items-center gap-5">
-                        <div class="w-12 h-12 rounded-xl bg-zinc-900 flex items-center justify-center border border-white/5 group-hover:border-blue-400/30 transition-all">
-                            <i class="fa-regular fa-envelope text-zinc-500 group-hover:text-blue-400"></i>
-                        </div>
-                        <div>
-                            <p class="text-[10px] font-black text-zinc-600 uppercase">E-mail</p>
-                            <p class="text-white font-bold tracking-tight">jkelvindev@gmail.com</p>
-                        </div>
-                    </div>
-                    <span class="text-[9px] font-black text-blue-500 opacity-0 group-hover:opacity-100 transition-opacity uppercase tracking-tighter">Enviar mensagem</span>
-                </a>
-            </div>
-        </div>
+  <section id="habilidades" class="skills-section ground-inverse" aria-labelledby="skills-h">
+    <div class="wrap">
+      <div class="section-heading"><div><h2 id="skills-h">Tecnologias na prática.</h2><p class="section-lead">Ferramentas que aparecem no meu código e nas soluções que desenvolvo.</p></div><span class="section-meta">Da modelagem à interface</span></div>
+      <div class="skill-grid">
+        <article class="skill-group"><div class="skill-heading"><span class="skill-symbol" aria-hidden="true">{ }</span><h3>Back-end & APIs</h3></div><p>APIs REST, validação de dados, autenticação e organização de regras de negócio.</p><div class="tech-list"><span><img src="assets/icons/python.svg" loading="lazy" alt="" width="24" height="24">Python</span><span><img src="assets/icons/nodejs.svg" loading="lazy" alt="" width="24" height="24">Node.js</span><span><img src="assets/icons/fastapi.svg" loading="lazy" alt="" width="24" height="24">FastAPI</span><span>Express</span><span>Fastify</span><span>Pydantic</span><span>JWT</span><span>Webhooks</span></div></article>
+        <article class="skill-group"><div class="skill-heading"><span class="skill-symbol" aria-hidden="true">&lt;/&gt;</span><h3>Front-end & interfaces</h3></div><p>Aplicações responsivas, componentes reutilizáveis e integração com APIs.</p><div class="tech-list"><span><img src="assets/icons/react.svg" loading="lazy" alt="" width="24" height="24">React</span><span><img src="assets/icons/typescript.svg" loading="lazy" alt="" width="24" height="24">TypeScript</span><span><img src="assets/icons/nextjs.svg" loading="lazy" alt="" width="24" height="24">Next.js</span><span>JavaScript</span><span>TanStack</span><span>Tailwind CSS</span><span>Radix UI</span><span>Vite</span></div></article>
+        <article class="skill-group"><div class="skill-heading"><span class="skill-symbol" aria-hidden="true">db</span><h3>Dados & persistência</h3></div><p>Modelagem relacional, migrações, tratamento de planilhas e acesso a dados.</p><div class="tech-list"><span><img src="assets/icons/postgresql.svg" loading="lazy" alt="" width="24" height="24">PostgreSQL</span><span><img src="assets/icons/supabase.svg" loading="lazy" alt="" width="24" height="24">Supabase & RLS</span><span>SQLite</span><span>MySQL</span><span>SQLAlchemy</span><span>Alembic</span><span>Drizzle ORM</span><span>Pandas</span></div></article>
+        <article class="skill-group"><div class="skill-heading"><span class="skill-symbol" aria-hidden="true">//</span><h3>IA, automação & infra</h3></div><p>Agentes de IA, fluxos automatizados, testes e monitoramento de infraestrutura.</p><div class="tech-list"><span><img src="assets/icons/docker.svg" loading="lazy" alt="" width="24" height="24">Docker</span><span><img src="assets/icons/git.svg" loading="lazy" alt="" width="24" height="24">Git</span><span>n8n</span><span>Gemini API</span><span>Ollama</span><span>FFmpeg</span><span>Zabbix</span><span>GitHub Actions</span><span>pytest</span><span>Vitest</span><span>Playwright</span></div></article>
+      </div>
     </div>
-</section>
+  </section>
 
-        </main>
-        <script>
-        // Lógica do Menu Mobile
-        const btn = document.getElementById('menu-toggle');
-        const menu = document.getElementById('mobile-menu-content');
-        const links = document.querySelectorAll('.mobile-link');
+  <section id="sobre" class="about-section" data-moment="word-highlight" aria-labelledby="about-h">
+    <div class="wrap">
+      <h2 id="about-h">Um pouco da minha trajetória.</h2>
+      <div class="grid about-grid"><div class="span-6">
+        <p class="mo-wh__text about-statement">Meu foco é conectar <strong>código</strong> a problemas reais, do tratamento dos dados à experiência de quem usa o sistema.</p>
+        <p class="about-copy">Sou desenvolvedor full stack, formado em Análise e Desenvolvimento de Sistemas. Trabalho em Teresina, PI, com sistemas web, automações, agentes de IA e infraestrutura.</p>
+        <p class="about-copy">Disponível para trabalho remoto, híbrido ou presencial. Leio documentação técnica em inglês e tenho conversação básica a intermediária.</p>
+        <a class="link resume-link" href="assets/files/joao-kelvin-curriculo.pdf" download="Joao-Kelvin-Curriculo.pdf">Baixar currículo</a>
+      </div><div class="span-6 journey">
+        <article><span class="journey-date">Nov 2026 — Atual</span><h3>Desenvolvedor Full Stack (Estágio)<br><span class="muted">Imobiliária R3R</span></h3><ul><li>Evolução e correção do sistema interno, do front-end à API, com TypeScript, JavaScript e Python.</li><li>Sistema próprio de chamados, criado com a gestão de TI para substituir pedidos manuais pelo WhatsApp.</li><li>Fluxos no n8n, agentes de IA, Docker e monitoramento com Zabbix.</li></ul></article>
+        <article><span class="journey-date">Jul — Dez 2025</span><h3>Estágio de TI<br><span class="muted">Grau Técnico Dirceu</span></h3><ul><li>Instrução e apoio técnico aos alunos, com foco em programação.</li><li>Automação da consolidação de planilhas acadêmicas com Python.</li><li>Manutenção de computadores e redes, e página web para a feira institucional.</li></ul></article>
+        <article><span class="journey-date">Concluído em 2026</span><h3>Análise e Desenvolvimento de Sistemas<br><span class="muted">UNINASSAU</span></h3></article>
+      </div></div>
+    </div>
+  </section>
 
-        btn.addEventListener('click', () => {
-            menu.classList.toggle('hidden');
-        });
-
-        links.forEach(link => {
-            link.addEventListener('click', () => menu.classList.add('hidden'));
-        });
-
-        // Scroll Reveal
-        const sr = ScrollReveal({
-            distance: '40px',
-            duration: 1000,
-            delay: 100,
-            reset: false
-        });
-        sr.reveal('.reveal-bottom', { origin: 'bottom' });
-        sr.reveal('.reveal-left', { origin: 'left' });
-    </script>
-    </body>
-    </html>
+  <section id="laboratorio" class="archive-section ground-surface" aria-labelledby="archive-h">
+    <div class="wrap"><div class="section-heading"><div><h2 id="archive-h">Outros projetos, novas perspectivas.</h2><p class="section-lead">APIs, ferramentas locais e experiências que ampliam minha prática.</p></div></div>
+      <div class="archive-list">
+        <!-- ARCHIVE_START -->
+<a class="archive-row" href="projetos/prospect.html"><div><h3>JK Prospect AI</h3><span class="archive-category">Produto · Pesquisa comercial</span></div><p class="archive-description">Pesquisa de negócios, inspeção de sites e pontuação comercial com justificativas por critério.</p><span class="archive-plus" aria-hidden="true">+</span></a>
+<a class="archive-row" href="projetos/v7.html"><div><h3>V7 Store</h3><span class="archive-category">Comércio · Catálogo digital</span></div><p class="archive-description">Catálogo de moda masculina com variantes, filtros, sacola persistente e checkout para WhatsApp.</p><span class="archive-plus" aria-hidden="true">+</span></a>
+<a class="archive-row" href="projetos/user-api.html"><div><h3>User Management API</h3><span class="archive-category">Back-end &amp; autenticação</span></div><p class="archive-description">API REST com cadastro, login, JWT e persistência relacional.</p><span class="archive-plus" aria-hidden="true">+</span></a>
+<a class="archive-row" href="projetos/data-analysis.html"><div><h3>Data Analysis System</h3><span class="archive-category">Dados &amp; automação</span></div><p class="archive-description">Consolidação de planilhas e geração de relatórios em uma aplicação desktop.</p><span class="archive-plus" aria-hidden="true">+</span></a>
+<a class="archive-row" href="projetos/trend.html"><div><h3>AI Trend Creator</h3><span class="archive-category">IA &amp; pipelines</span></div><p class="archive-description">Pipeline local de descoberta, roteiros e produção de vídeos com revisão humana.</p><span class="archive-plus" aria-hidden="true">+</span></a>
+<a class="archive-row" href="projetos/lar.html"><div><h3>Lar da Criança</h3><span class="archive-category">Web &amp; impacto social</span></div><p class="archive-description">Site institucional para apresentar o trabalho e as iniciativas do Lar da Criança.</p><span class="archive-plus" aria-hidden="true">+</span></a>
+<a class="archive-row" href="projetos/lembrete.html"><div><h3>Lembrete de Pagamentos</h3><span class="archive-category">Automação &amp; organização</span></div><p class="archive-description">Painel e CLI para organizar faturas, vencimentos e registros de pagamento.</p><span class="archive-plus" aria-hidden="true">+</span></a>
+<a class="archive-row" href="projetos/corrida.html"><div><h3>CorridaCerta</h3><span class="archive-category">Aplicação web</span></div><p class="archive-description">Aplicação React com API Node.js, autenticação e persistência em MongoDB.</p><span class="archive-plus" aria-hidden="true">+</span></a>
+<!-- ARCHIVE_END -->
+      </div>
+    </div>
+  </section>
+</main>
+<footer id="contato" class="closing portfolio-footer">
+  <div class="wrap">
+    <div class="contact-top"><div class="close-type"><p class="contact-label">Contato</p><h2>Vamos construir<br>o próximo projeto?</h2><p>Estou aberto a oportunidades em desenvolvimento, projetos e colaborações.</p><a class="btn btn--primary btn--xl" href="mailto:jkelvindev@gmail.com">Vamos conversar</a></div><div class="contact-channels"><a href="mailto:jkelvindev@gmail.com"><span>E-mail</span><strong>jkelvindev@gmail.com</strong></a><a href="https://www.linkedin.com/in/joaokelvindev/" target="_blank" rel="noopener noreferrer"><span>Conexões & trajetória</span><strong>LinkedIn</strong></a><a href="https://github.com/JoaoKelvinDev" target="_blank" rel="noopener noreferrer"><span>Repositórios & código</span><strong>GitHub</strong></a></div></div>
+    <div class="footer-directory"><div class="footer-main"><a class="nav__logo" href="#top"><span class="jk-mark" aria-hidden="true">jk.</span>João Kelvin</a><div class="footer-links"><a href="https://www.linkedin.com/in/joaokelvindev/" target="_blank" rel="noopener noreferrer">LinkedIn<span class="sr-only"> (abre em nova aba)</span></a><a href="https://github.com/JoaoKelvinDev" target="_blank" rel="noopener noreferrer">GitHub<span class="sr-only"> (abre em nova aba)</span></a><a href="mailto:jkelvindev@gmail.com">Enviar e-mail</a><a href="assets/files/joao-kelvin-curriculo.pdf" download>Currículo</a></div></div><div class="footer-legal"><span>© <span data-year>2026</span> João Kelvin</span><span>Parte das capas é conceitual, criada com IA. Marcas pertencem aos seus titulares.</span><a href="#top">Voltar ao início</a></div></div>
+  </div>
+</footer>
+</body>
+</html>

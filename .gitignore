@@ -1,0 +1,6 @@
+.backups/
+.taste-skill/
+shots/
+node_modules/
+*.log
+assets/projects/originals/
