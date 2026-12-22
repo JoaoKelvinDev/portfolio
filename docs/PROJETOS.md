@@ -11,6 +11,7 @@ Revisão realizada em 18 de novembro de 2026, com base nos projetos em `Document
 | Radar de IA | `Radar de IA e Tecnologia` | README, Next.js, TypeScript, Drizzle e PostgreSQL; feed, cursor, integrações e worker. O README público do Signal-Watch corresponde ao projeto local. |
 | Açaí Ki-Delícia | `acai-ki-delicia-digital-main` | README, React/TypeScript, componentes, hooks, carrinho, personalização e integração com WhatsApp. |
 | JK Prospect AI | `jk-prospect-ai` | README, API FastAPI/Pydantic, frontend React/TypeScript, inspeção e pontuação por evidências. O README público confirma o escopo local. |
+| Hydra Agents | `hydra-agents` (privado) | README, runners, detectores de limite, checkpoint e HANDOFF.md até a fase 4A (c9179d1); 82 testes passaram. Capa com agente simulado e caminhos de pasta trocados por um exemplo. |
 | V7 Store | `V7 FREELANCER/v7-store` | README e estrutura do aplicativo, React/TypeScript, Zustand, catálogo, carrinho e checkout. O README público confirma a estrutura local. |
 
 ## Projetos complementares
@@ -77,3 +78,6 @@ Esta seção prevalece sobre as anteriores quando houver diferença.
 - SEA: apresentação no Centelha PI e classificação para a Fábrica de Protótipos da Startup Piauí, informadas por João Kelvin.
 - Logo servida em `assets/logo-jk.webp` (192 px); `JK - LOGO.webp` ficou como original.
 - Início: texto novo informado por João Kelvin, em duas colunas sob o título, com faixa de cidade, modalidade e disponibilidade; sem citar projetos ao lado.
+- Destaques em três colunas no computador. Hydra Agents entrou nos destaques; JK Prospect AI ficou em "Outros projetos", com texto atualizado pelo README do projeto.
+- A seção de tecnologias mostra a stack principal e cinco áreas. Fastify, n8n, Zabbix e API oficial do WhatsApp vêm da experiência na R3R, confirmada por João Kelvin. Claude Code aparece como método de trabalho. TypeScript (Sistema Veterinário e AutoClips AI) e Python (Finance Hub) foram incluídos nas listas dos projetos.
+- Ícones: origem e licenças em `assets/icons/ORIGEM.txt`.

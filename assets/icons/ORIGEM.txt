@@ -1,0 +1,7 @@
+Ícones de tecnologias
+
+Devicon 2.18.0 (MIT, ver LICENSE.txt): docker, fastapi, git, nextjs, nodejs, postgresql, python, react, supabase, typescript, express, fastify, javascript, vite, tailwindcss, sqlalchemy, sqlite, githubactions, pytest, vitest, playwright, html5, vercel.
+Simple Icons 16.41.0 (CC0 1.0): pydantic, jsonwebtokens, whatsapp, googlegemini, n8n, claude.
+Desenhos próprios, genéricos: webhooks, monitoramento (Zabbix), json, agentes.
+
+As marcas pertencem aos seus respectivos donos.

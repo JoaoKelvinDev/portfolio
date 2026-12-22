@@ -1,6 +1,6 @@
 # João Kelvin — Portfólio
 
-Portfólio renovado com oito projetos em destaque, oito complementares e uma página própria para cada um. Design em cinza e azul, temas claro e escuro, filtros por área, navegação para celular e animações com suporte à preferência por movimento reduzido.
+Portfólio renovado com nove projetos em destaque, oito complementares e uma página própria para cada um. Design em cinza e azul, temas claro e escuro, filtros por área, navegação para celular e animações com suporte à preferência por movimento reduzido.
 
 ## Abrir no Windows
 
@@ -16,10 +16,10 @@ Abra **http://127.0.0.1:4173**. Requer Node.js 22 ou superior. Não é necessár
 
 ## Conteúdo
 
-- Destaques: Sistema Veterinário, AutoClips AI, SEA, Reserva de Poltronas, Windows Optimizer Pro, Finance Hub, Radar de IA e Açaí Ki-Delícia.
-- Outros projetos: JK Prospect AI, V7 Store, User Management API, Data Analysis System, AI Trend Creator, Lar da Criança, Lembrete de Pagamentos e CorridaCerta.
+- Destaques: Sistema Veterinário, AutoClips AI, SEA, Hydra Agents, Reserva de Poltronas, Windows Optimizer Pro, Finance Hub, Radar de IA e Açaí Ki-Delícia.
+- Outros projetos: V7 Store, User Management API, Data Analysis System, AI Trend Creator, Lar da Criança, Lembrete de Pagamentos e CorridaCerta.
 - Páginas com contexto, implementação, tecnologias, limitações e links públicos confirmados.
-- Habilidades organizadas em back-end, front-end, dados e automação.
+- Tecnologias por capacidade, com stack principal: IA e LLMs, automação, back-end e dados, front-end, qualidade e entrega.
 - Currículo de dezembro de 2026 disponível para download e contatos de LinkedIn, GitHub e e-mail.
 
 Experiência, formação e habilidades seguem o currículo de dezembro de 2026; os projetos, o código e a documentação de cada repositório.
@@ -48,7 +48,7 @@ O build não requer bibliotecas externas. O site é estático e pode ser servido
 
 ## Imagens e fontes
 
-As capas de AutoClips AI, Reserva de Poltronas, Windows Optimizer Pro, Finance Hub, Sistema Veterinário, SEA, Açaí Ki-Delícia e V7 Store usam telas reais (`coverReal` no JSON); SEA e Sistema Veterinário mostram dados fictícios. As de Radar de IA e JK Prospect AI foram geradas com IA para representar o escopo dos projetos. Os originais PNG, as versões WebP e os prompts completos estão em `assets/projects/`. O navegador escolhe a resolução adequada com `srcset`.
+As capas de AutoClips AI, Hydra Agents, Reserva de Poltronas, Windows Optimizer Pro, Finance Hub, Sistema Veterinário, SEA, Açaí Ki-Delícia e V7 Store usam telas reais (`coverReal` no JSON); SEA e Sistema Veterinário mostram dados fictícios. As de Radar de IA e JK Prospect AI foram geradas com IA para representar o escopo dos projetos. Os originais PNG, as versões WebP e os prompts completos estão em `assets/projects/`. O navegador escolhe a resolução adequada com `srcset`.
 
 Fontes e ícones são locais, com as respectivas licenças. O site não carrega JavaScript de CDNs.
 
