@@ -76,3 +76,4 @@ Esta seção prevalece sobre as anteriores quando houver diferença.
 - Sistema Veterinário, SEA, Açaí Ki-Delícia e V7 Store trocaram a capa conceitual por telas reais dos sites publicados. SEA e Sistema Veterinário foram capturados com dados fictícios, com as chamadas ao servidor simuladas no navegador.
 - SEA: apresentação no Centelha PI e classificação para a Fábrica de Protótipos da Startup Piauí, informadas por João Kelvin.
 - Logo servida em `assets/logo-jk.webp` (192 px); `JK - LOGO.webp` ficou como original.
+- Início: texto novo informado por João Kelvin; a lista de atuação deu lugar a uma vitrine com telas reais (`assets/hero/`), SEA com dados fictícios e Açaí Ki-Delícia.
