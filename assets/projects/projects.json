@@ -12,6 +12,7 @@
       "Python",
       "FastAPI",
       "React",
+      "TypeScript",
       "PostgreSQL",
       "SQLAlchemy",
       "Alembic",
@@ -48,6 +49,7 @@
       "Python",
       "FastAPI",
       "React",
+      "TypeScript",
       "FFmpeg",
       "faster-whisper",
       "Piper TTS",
@@ -101,6 +103,39 @@
       "Projeto apresentado no Centelha PI.",
       "Classificado para participar da Fábrica de Protótipos da Startup Piauí."
     ]
+  },
+  {
+    "id": "hydra",
+    "name": "Hydra Agents",
+    "subtitle": "O trabalho continua quando o agente para.",
+    "category": "automation",
+    "label": "Automação · Agentes de IA",
+    "cover": "hydra.webp",
+    "coverReal": true,
+    "coverNote": "Tela real do sistema, com agente simulado e dados fictícios.",
+    "featured": true,
+    "summary": "Executa agentes de código em repositórios Git e salva o trabalho quando um deles atinge o limite de uso.",
+    "stack": [
+      "Python",
+      "FastAPI",
+      "React",
+      "Claude Code",
+      "Codex CLI",
+      "TypeScript",
+      "SQLite",
+      "Git",
+      "pytest"
+    ],
+    "context": "Agentes de código param no meio da tarefa quando o limite de uso acaba, e o contexto se perde. O Hydra guarda o estado no próprio Git, para que o trabalho possa continuar com outro agente.",
+    "implementation": [
+      "Execução do Claude Code e do Codex CLI pela mesma interface, cada um com detector de limite.",
+      "Cada sessão roda em um git worktree e em uma branch próprios, sem alterar a pasta original.",
+      "No limite, o sistema faz um commit de checkpoint e gera um HANDOFF.md com o que foi feito e o que falta.",
+      "Acompanhamento ao vivo por SSE, com histórico de eventos e cota de uso quando o agente informa.",
+      "Agente simulado para testar conclusão, erro e limite sem gastar cota."
+    ],
+    "status": "Em desenvolvimento, para uso pessoal. A troca automática entre agentes é a próxima etapa. O repositório é privado.",
+    "source": "hydra-agents"
   },
   {
     "id": "reserva",
@@ -174,6 +209,7 @@
     "featured": true,
     "summary": "Painel financeiro pessoal com contas, cartões, orçamento e relatórios, sobre uma API própria.",
     "stack": [
+      "Python",
       "FastAPI",
       "React",
       "TypeScript",
@@ -258,23 +294,25 @@
     "label": "Produto · Pesquisa comercial",
     "cover": "prospect.webp",
     "featured": false,
-    "summary": "Pesquisa de negócios, inspeção de sites e pontuação comercial com justificativas por critério.",
+    "summary": "Pesquisa de empresas em dados abertos, pontuação comercial justificada e acompanhamento dos contatos.",
     "stack": [
-      "FastAPI",
       "Python",
+      "FastAPI",
       "React",
       "TypeScript",
+      "DuckDB",
+      "Supabase",
       "Pydantic",
       "HTTPX"
     ],
     "context": "Antes de sugerir uma solução comercial, é preciso registrar o que foi observado. O projeto organiza negócios, evidências e critérios de pontuação para tornar essa análise rastreável.",
     "implementation": [
-      "Discovery com catálogo fictício e cadastro manual de negócios.",
-      "Inspeção de uma URL candidata e registro de evidências.",
-      "Pontuação de 0 a 100 com regras versionadas e justificativas.",
-      "Frontend integrado à API, com invalidação de análises após alterações."
+      "Pesquisa de empresas reais no Overture Maps, um mapa aberto, lido com DuckDB.",
+      "Inspeção de sites e pontuação de 0 a 100, com evidências e justificativas por critério.",
+      "Favoritas, histórico e acompanhamento de contatos salvos em um Supabase local.",
+      "Exportação da lista em Excel e PDF."
     ],
-    "status": "Protótipo local. O analisador de IA é simulado, sem LLM. Os registros ficam na memória da sessão; não há persistência, envio de mensagens ou descoberta real de estabelecimentos.",
+    "status": "Em uso pessoal, no computador local. A análise e os rascunhos de mensagem são simulados, sem LLM, e o sistema não envia mensagens. Parte dos dados abertos pode estar desatualizada.",
     "source": "jk-prospect-ai",
     "repo": "https://github.com/JoaoKelvinDev/JK-ProspectAI"
   },
