@@ -70,3 +70,9 @@ Esta seção prevalece sobre as anteriores quando houver diferença.
 - As quatro capas novas usam telas reais. O Finance Hub usa valores fictícios.
 - O Radar segue sem link de demonstração: em 21/12 a API publicada respondeu 503.
 - Tema Glacier Blue, com o escuro como padrão, início com apresentação pessoal e trajetória em linha do tempo. O currículo para download inclui as atividades da R3R informadas por João Kelvin em 21/12.
+
+## Atualização de 22/12/2026
+
+- Sistema Veterinário, SEA, Açaí Ki-Delícia e V7 Store trocaram a capa conceitual por telas reais dos sites publicados. SEA e Sistema Veterinário foram capturados com dados fictícios, com as chamadas ao servidor simuladas no navegador.
+- SEA: apresentação no Centelha PI e classificação para a Fábrica de Protótipos da Startup Piauí, informadas por João Kelvin.
+- Logo servida em `assets/logo-jk.webp` (192 px); `JK - LOGO.webp` ficou como original.

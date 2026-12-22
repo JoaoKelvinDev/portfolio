@@ -48,7 +48,7 @@ O build não requer bibliotecas externas. O site é estático e pode ser servido
 
 ## Imagens e fontes
 
-As capas de AutoClips AI, Reserva de Poltronas, Windows Optimizer Pro e Finance Hub usam telas reais (`coverReal` no JSON). As outras seis foram geradas com IA para representar o escopo dos projetos. Os originais PNG, as versões WebP e os prompts completos estão em `assets/projects/`. O navegador escolhe a resolução adequada com `srcset`.
+As capas de AutoClips AI, Reserva de Poltronas, Windows Optimizer Pro, Finance Hub, Sistema Veterinário, SEA, Açaí Ki-Delícia e V7 Store usam telas reais (`coverReal` no JSON); SEA e Sistema Veterinário mostram dados fictícios. As de Radar de IA e JK Prospect AI foram geradas com IA para representar o escopo dos projetos. Os originais PNG, as versões WebP e os prompts completos estão em `assets/projects/`. O navegador escolhe a resolução adequada com `srcset`.
 
 Fontes e ícones são locais, com as respectivas licenças. O site não carrega JavaScript de CDNs.
 

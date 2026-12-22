@@ -30,7 +30,9 @@
     "demo": "https://vetsys-demo.vercel.app",
     "demoLabel": "Abrir demonstração",
     "demoNote": "A demonstração requer um login individual fornecido pelo responsável.",
-    "source": "Sistema Veterinário"
+    "source": "Sistema Veterinário",
+    "coverReal": true,
+    "coverNote": "Tela do sistema com dados fictícios."
   },
   {
     "id": "autoclips",
@@ -91,7 +93,14 @@
     "source": "PROJETO SEA/SEA",
     "repo": "https://github.com/JoaoKelvinDev/SEA-Sistema-Educacional-Avancado",
     "demo": "https://sea-sistema-educacional-avancado.vercel.app",
-    "demoLabel": "Abrir projeto"
+    "demoLabel": "Abrir projeto",
+    "coverReal": true,
+    "coverNote": "Tela do sistema com dados fictícios.",
+    "highlight": "Apresentado no Centelha PI e classificado para a Fábrica de Protótipos da Startup Piauí.",
+    "recognition": [
+      "Projeto apresentado no Centelha PI.",
+      "Classificado para participar da Fábrica de Protótipos da Startup Piauí."
+    ]
   },
   {
     "id": "reserva",
@@ -238,7 +247,8 @@
     "repo": "https://github.com/JoaoKelvinDev/acai-site",
     "demo": "https://acaikideliciapl.com.br",
     "demoLabel": "Visitar o site",
-    "source": "acai-ki-delicia-digital-main"
+    "source": "acai-ki-delicia-digital-main",
+    "coverReal": true
   },
   {
     "id": "prospect",
@@ -295,7 +305,8 @@
     "source": "V7 FREELANCER/v7-store",
     "repo": "https://github.com/JoaoKelvinDev/V7-STORE",
     "demo": "https://v7-store.vercel.app",
-    "demoLabel": "Abrir projeto"
+    "demoLabel": "Abrir projeto",
+    "coverReal": true
   },
   {
     "id": "user-api",
